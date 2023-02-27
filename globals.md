@@ -39,13 +39,3 @@ Get a DMF-based mod instance.
 **Returns**
 
 The mod instance, or `nil` if it doesn't exist.
-
-
-<!--========================================================================-->
-## Properties
-
-<!--========================================================================-->
-### `VT1`
-+ Type: _[boolean]_
-
-A global flag that is set to `true` if the game is Vermintide 1, or `false` otherwise.
