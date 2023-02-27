@@ -1,6 +1,6 @@
 + **Welcome**
 
-  + [Introduction](README)
+  + [Introduction](introduction)
   + [Getting Started](getting-started)
 
 + **DMF API reference**
