@@ -1,6 +1,6 @@
 # Installing Mods
 
-1. Download the Darktide Mod Loader (DML) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/19 ([Modders Discord Mirror](https://cdn.discordapp.com/attachments/1048312484227973120/1079276466610634822/Darktide-Mod-Loader.zip))
+1. Download the Darktide Mod Loader (DML) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/19 ([GitHub Mirror](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Loader/releases))
 2. Open Darktide-Mod-Loader.zip and extract all the files into your game folder. e.g. `Steam\steamapps\common\Warhammer 40,000 DARKTIDE` ![](https://i.imgur.com/JkDI5vX.gif)
 3. Go into your game folder and run the file `toggle_darktide_mods.bat`. It will patch the game to load mods. There is no confirmation, other than a command prompt window that quickly opens and closes. ![](https://i.imgur.com/q4dT61m.gif)
 4. Download the Darktide Mod Framework (DMF) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/8
