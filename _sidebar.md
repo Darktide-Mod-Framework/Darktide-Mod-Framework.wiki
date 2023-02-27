@@ -5,22 +5,17 @@
 
 + **DMF API reference**
 
-  + [Chat](chat)
   + [Commands](commands)
   + [Debugging](debugging)
   + [Events](events)
   + [Globals](globals)
   + [Hooks](hooks)
-  + [HUD Components](hud-components)
   + [Localization](localization)
   + [Logging](logging)
   + [Mod Data](mod-data)
-  + [Packages](packages)
   + [Safe calls](safe-calls)
   + [Settings](settings)
-  + [Views](views)
   + [Widgets (mod options)](widgets)
-
 
 + **External documentation**
 
