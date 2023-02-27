@@ -1,7 +1,7 @@
 + **Welcome**
 
   + [Introduction](README)
-  + [Getting Started](getting-started)
+  + [Installing Mods](installing-mods)
 
 + **DMF API reference**
 
