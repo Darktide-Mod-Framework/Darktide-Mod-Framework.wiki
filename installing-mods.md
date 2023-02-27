@@ -1,0 +1,16 @@
+# Installing Mods
+
+1. Download the Darktide Mod Loader (DML) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/19 ([Modders Discord Mirror](https://cdn.discordapp.com/attachments/1048312484227973120/1079276466610634822/Darktide-Mod-Loader.zip))
+2. Open Darktide-Mod-Loader.zip and extract all the files into your game folder. e.g. `Steam\steamapps\common\Warhammer 40,000 DARKTIDE` ![](https://i.imgur.com/JkDI5vX.gif)
+3. Go into your game folder and run the file `toggle_darktide_mods.bat`. It will patch the game to load mods. There is no confirmation, other than a command prompt window that quickly opens and closes. ![](https://i.imgur.com/q4dT61m.gif)
+4. Download the Darktide Mod Framework (DMF) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/8
+5. Open the `Darktide Mod Framework-x-xx-x-xx.zip` file and extract all the files into it the `mods` folder in your game folder ![](https://i.imgur.com/fKh2B5j.gif)
+6. Now you need to install the mods. It's not quite as automatic as the other
+7. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
+    1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the folder into the same `mods` folder as you put `dmf`
+    2. In order for the mod to load, you must type the folder name (in this case `PreviewCosmetics`) into the `mod_load_order.txt` file located inside the `mods` folder
+    3. Remember to save the file
+    4. Before you panic, check out the GIF below. Fortunately, it's not that difficult. ![](https://i.imgur.com/Zpf8OSh.gif)
+8. So every time you download a mod, drop it into the mods folder, and then type the folder name exactly as it is, into the mod_load_order.txt file.
+9. Here's another GIF, with a few other mods: ![](https://i.imgur.com/ykawFMG.gif)
+10. Done! Check the new "Mod Options" inside Darktide, in the [ESC] menu. 
