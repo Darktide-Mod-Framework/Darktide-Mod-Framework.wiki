@@ -100,6 +100,15 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 + `handler` _[function]_ Hook handler.
   + `...` _[any]_ Function arguments.
 
+<!--========================================================================-->
+### `DMFMod:hook_require`
+Hook Require allows you to hook every past and future version of a game file, executing a callback function on every instance
+The chain of events is determined by mod load order
+
+**Parameters**
+
++ `obj_str` _[string]_ The filename of the target`
++ `callback_func` _[function]_ hook handler
 
 <!--========================================================================-->
 ### `DMFMod:hook_enable`
