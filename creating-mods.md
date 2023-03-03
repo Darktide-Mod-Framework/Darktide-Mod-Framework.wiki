@@ -34,6 +34,7 @@ This file returns a table of localizations for use in your mod. See [Localizatio
 
 Some notable modders have graciously uploaded the source code of their mods:
 
-- [raindish's darktide mods](https://github.com/danreeves/darktide-mods)
+- [Aussiemon's Darktide Mods](https://github.com/aussiemon/darktide-mods)
+- [raindish's Darktide Mods](https://github.com/danreeves/darktide-mods)
 
 Contibute to the community by sharing your open source mods here.
