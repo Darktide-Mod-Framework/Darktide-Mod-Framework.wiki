@@ -103,6 +103,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 <!--========================================================================-->
 ### `DMFMod:hook_require`
 Hook Require allows you to hook every past and future version of a game file, executing a callback function on every instance
+This also can be used to hook functions inside the file (see examples)
 The chain of events is determined by mod load order
 
 **Parameters**
@@ -155,6 +156,14 @@ mod:hook(math, "cos", function(func, angle)
     -- (2) Return values are modified.
     val = -val
     return val
+end)
+```
+### Hook inside hook_require
+```lua
+mod:hook_require("scripts/utilities/items", function(instance)
+  mod:hook_safe(instance, "character_level", function(item, ...)
+    mod:notify("Hook is working!")
+  end)
 end)
 ```
 
