@@ -11,4 +11,4 @@ Mods created for the project may utilize:
 - Rewritten, lightweight mod functions
 - An on-event call system
 
-The Darktide Mod Framework is a fork of the Vermintide Mod Framework that originally started in Warhammer End Times: Vermintide as an unofficial modding platform. In the time since, the framework has been rewritten and redesigned with contributions from many unique members of the community; culminating in this unified project.
+The Darktide Mod Framework is a fork of the [Vermintide Mod Framework](https://vmf-docs.verminti.de) that originally started in Warhammer End Times: Vermintide as an unofficial modding platform. In the time since, the framework has been rewritten and redesigned with contributions from many unique members of the community; culminating in this unified project.
