@@ -10,7 +10,7 @@
 A DMF mod is initially comprised of three files:
 - `<mod name>/scripts/mods/<mod name>/<mod name>.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_data.lua`
-- `<mod name/scripts/mods/<mod name>/<mod name>_localization.lua`
+- `<mod name>/scripts/mods/<mod name>/<mod name>_localization.lua`
 
 ### `<mod name>.lua`
 
