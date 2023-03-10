@@ -37,5 +37,6 @@ Some notable modders have graciously uploaded the source code of their mods:
 - [Aussiemon's Darktide Mods](https://github.com/aussiemon/darktide-mods)
 - [raindish's Darktide Mods](https://github.com/danreeves/darktide-mods)
 - [Wobin's Darktide Mods](https://github.com/stars/Wobin/lists/darktide-mods)
+- [alxl's Darktide Mods](https://github.com/ItsAlxl/DarktideMods)
 
 Contibute to the community by sharing your open source mods here.
