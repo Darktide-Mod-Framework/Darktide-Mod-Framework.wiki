@@ -3,6 +3,7 @@
   + [Introduction](README)
   + [Installing Mods](installing-mods)
   + [Creating Mods](creating-mods)
+  + [FAQs](faqs)
 
 + **DMF API reference**
 
