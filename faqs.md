@@ -1,5 +1,9 @@
 # FAQs
 
+## The game updated and mods stopped working. Is are they broken?
+After every update the game needs patching to load mods again. Try rerunning `toggle_darktide_mods.bat`. If it continues not working report your issue in the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8).
+
+----
 ## I think a mod is crashing me! How do I find out which one is to blame?
 1. Open the log of the crash with a text editor (Notepad will do). [See below for how.](#where-can-I-find-the-game-logs)
 1. Search for `scripts/mods/`. You should get one or more matches like this near the end of the file:
