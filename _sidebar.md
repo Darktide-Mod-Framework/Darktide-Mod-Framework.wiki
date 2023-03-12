@@ -4,6 +4,7 @@
   + [Installing Mods](installing-mods)
   + [Creating Mods](creating-mods)
   + [FAQs](faqs)
+  + [Useful Snippets](useful-snippets)
 
 + **DMF API reference**
 
