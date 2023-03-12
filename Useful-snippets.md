@@ -1,4 +1,4 @@
-# Snippets from Fractionality
+# Snippets from Fracticality
 ## Recreate the HUD 
 The UI definitions are just data that is used to construct widgets, so you need the UI to re-construct those widgets from the changed data.
 ```lua
