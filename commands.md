@@ -87,36 +87,54 @@ This example adds a `/delayed` command that sends chat messages after a short de
 
 
 ```lua
--- FILE: ./scripts/mods/my_mod/my_mod.lua
-local _reminders = {}
+-- FILE: ./scripts/mods/delayed_message/delayed_message.lua
 
--- The help string can have multiple lines.
-local CMD_REMINDER_HELP = [[
-Send a chat message after a delay.
-Usage: /delayed <delay> <message>
-]]
+local mod = get_mod("DelayedMessage")
+local DESCRIPTION = "<seconds> <message> (Send chat message after a delay)"
+local delayedMessages = {}
 
-mod:command("reminder", CMD_REMINDER_HELP, function(...)
-    local phrase = table.concat({...}, " ")
-    if phrase == "" then
-        mod:error("No phrase provided.")
-        return
-    end
+mod:command("delayed", DESCRIPTION, function(delay, ...)
+	delay = tonumber(delay)
 
-    table.insert(_reminders, delay)
+	if delay == nil then
+		mod:error("No delay provided.")
+		return
+	end
+
+	local message = table.concat({...}, " ")
+
+	if message == "" then
+		mod:error("No phrase provided.")
+		return
+	end
+
+	table.insert(delayedMessages, {
+		message = message,
+		time = os.clock() + delay,
+	})
 end)
 
--- AUXILIARY METHOD: Sends chat messages that are due.
-function mod.update(dt)
-    for phrase, t in pairs(_delayed_phrases) do
-        t = t - dt -- Decrement the timer
 
-        if t < 0 then
-            Managers.chat:send_chat_message(1, phrase)
-            _delayed_phrases[phrase] = nil
-        else
-            _delayed_phrases[phrase] = t
-        end
-    end
+function mod.update()
+	if #delayedMessages == 0 then
+		return
+	end
+
+	for i, delayed in pairs(delayedMessages) do
+		if os.clock() >= delayed.time then
+			local sessionId, _ = next(Managers.chat:sessions())
+			Managers.chat:send_channel_message(sessionId, delayed.message)
+
+			table.remove(delayedMessages, i)
+		end
+	end
 end
+
 ```
+
+Running `/delayed 3 Blood for the emperor, skulls for the golden throne` will insert the following item in the `delayedMessages` table:
+```lua
+{ message = "Blood for the emperor, skulls for the golden throne", time = 13.002818 } -- if os.clock() is currently 10.002818
+```
+
+`mod.update()` will be called every frame, checking whether each message's delayed time is equal to or greater than the current CPU clock time. If so, the message is sent and removed from the table. Note that the description passed to `mod:command()` should not be multi-line as this currently causes UI issues.
