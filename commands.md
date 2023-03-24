@@ -122,7 +122,7 @@ function mod.update()
 
 	for i, delayed in pairs(delayedMessages) do
 		if os.clock() >= delayed.time then
-			local sessionId, _ = next(Managers.chat:sessions())
+			local sessionId = next(Managers.chat:sessions())
 			Managers.chat:send_channel_message(sessionId, delayed.message)
 
 			table.remove(delayedMessages, i)
