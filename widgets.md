@@ -58,6 +58,7 @@ Generic widget data specific for all widgets (with few exceptions).
 + `type` _[string]_ Widget type.
 + `title` _[string?]_ Localization id of the widget's title.
 + `tooltip` _[string?]_ Localization id of the widget's tooltip.
++ `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
 + `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: 'group' widget does not require `default_value`)
 + `sub_widgets` _[table]_ Child widgets of current widget. They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.
 
@@ -109,6 +110,7 @@ Widget that allows to have 2 and more options to be picked from.
 + `options` _[table]_ List of selectable options.
   + `text` _[string]_ Option's localization_id.
   + `value` Widget's setting will be set to this value, when this option is picked.
+  + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
   + `show_widgets` _[table?]_ Table with indices of sub_widgets that will become visible, when this option is picked. If not specified, all sub_widgets will be hidden.
 
 
