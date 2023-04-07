@@ -40,3 +40,17 @@ mod:hook_safe(UIRenderer, "begin_pass", function(self, ui_scenegraph, input_serv
 end)
 
 ```
+
+## Set your locale to test other languages
+You can add this text to **binaries\mod_loader** above `local localization_manager = LocalizationManager:new()` in `Main.init` to hardcode the game's localization id: 
+```
+local app_user_setting_orig = Application.user_setting
+Application.user_setting = function(setting_id, ...)
+  if setting_id == "language_id" then
+    return "zh-cn" -- Change this to change locale
+  else
+    return app_user_setting_orig(setting_id, ...)
+  end
+end
+```
+This lets you view the game in other languages without needing to change your system language 
