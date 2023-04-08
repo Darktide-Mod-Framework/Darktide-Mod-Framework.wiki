@@ -5,9 +5,10 @@ DMF has a built-in settings manager, through which you can provide a way for use
 + **Settings are namespaced.** Two mods can define a setting with the same name and they will be independent of each other.
 + **Only [JSON](http://www.json.org) serializable types can be stored.** See the table below for the equivalent types between Lua and JSON.
   Notably, JSON object keys can _only_ be strings.
-+ **Data is stored in the game's configuration file.** Stored settings will persist between sessions and mod re-installs. The file locations are:
-    + VT1: `%AppData%\Fatshark\Warhammer End Times Vermintide\user_settings.config`
-    + VT2: `%AppData%\Fatshark\Vermintide 2\user_settings.config`
++ **Data is stored in the game's configuration file.** Stored settings will persist between sessions and mod re-installs. The file locations is:
+
+      %AppData%\Fatshark\Darktide\user_settings.config
+
 + **Settings are not immediately flushed when changed.** The following events trigger a settings flush.
   + The game state changes.
   + Mods are reloaded.
