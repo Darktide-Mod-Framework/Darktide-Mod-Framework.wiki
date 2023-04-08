@@ -5,7 +5,7 @@ DMF has a built-in settings manager, through which you can provide a way for use
 + **Settings are namespaced.** Two mods can define a setting with the same name and they will be independent of each other.
 + **Only [JSON](http://www.json.org) serializable types can be stored.** See the table below for the equivalent types between Lua and JSON.
   Notably, JSON object keys can _only_ be strings.
-+ **Data is stored in the game's configuration file.** Stored settings will persist between sessions and mod re-installs. The file locations is:
++ **Data is stored in the game's configuration file.** Stored settings will persist between sessions and mod re-installs. The file's location is:
 
       %AppData%\Fatshark\Darktide\user_settings.config
 
