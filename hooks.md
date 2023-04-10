@@ -102,9 +102,11 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 
 <!--========================================================================-->
 ### `DMFMod:hook_require`
-Hook Require allows you to hook every past and future version of a game file, executing a callback function on every instance.
-This also can be used to hook functions inside the file (see examples).
-The chain of events is determined by mod load order
+`hook_require` allows you to hook every past and future version of a game file, executing a callback function on every instance.
+This also can be used to hook functions inside the file (see [examples](#hook-inside-hook_require)).
+The chain of events is determined by mod load order.
+
+Note that this hook cannot be disabled, although other types of hook made within its callback can still be enabled/disabled.
 
 **Parameters**
 
