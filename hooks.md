@@ -60,7 +60,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 ### `DMFMod:hook`
 Hook into a function, allowing to replace its behaviour.
 
-This is the core function that allows modders to alter any behaviour of Vermintide in a compatible way.
+This is the core function that allows modders to alter any behaviour of Darktide in a compatible way.
 
 !> **A hook may not be executed when the function is called.** Hook handlers are _not_ required to call the next one in the chain. Thus, any hook may cut the chain short by not calling `func`. Any subsequent hooks in the chain will never be executed. If this is a dealbreaker, consider the alternative [`hook_safe`](#DMFModhook_safe) that is always executed.
 
