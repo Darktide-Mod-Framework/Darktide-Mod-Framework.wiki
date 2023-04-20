@@ -54,3 +54,10 @@ Application.user_setting = function(setting_id, ...)
 end
 ```
 This lets you view the game in other languages without needing to change your system language 
+
+# General terminology
+### Husks 
+Husks are the "marionette mirror" of a unit that is controlled by a remote peer.
+The common case is the player, as the main/controlling version of a player is naturally on the machine that particular human is sitting in front of, while everyone else sees a "mirror" of that, which isn't controlled locally, but from the remote machine
+### Entity
+An Entity is a "discrete thing that exists". Units with or without script extensions are entities, but so are light sources, static units in the level, collision volumes, ... An entity can even be an empty thing that merely exists to mark a position for something else (e.g. like the "Empty" in Blender that doesn't have any vertices of its own, but still behaves like an object in the scene)
