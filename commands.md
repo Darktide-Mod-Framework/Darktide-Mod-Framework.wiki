@@ -63,21 +63,21 @@ Re-enables a disabled chat command registered by this mod.
 ### `DMFMod:remove_all_commands`
 Removes all commands registered by this mod.
 
-This is equivalent to calling [`command_remove`](#VMFModcommand_remove) on all commands registered by this mod.
+This is equivalent to calling [`command_remove`](#dmfmodcommand_remove) on all commands registered by this mod.
 
 
 <!--========================================================================-->
 ### `DMFMod:disable_all_commands`
 Disables all commands registered by this mod.
 
-This is equivalent to calling [`command_disable`](#VMFModcommand_disable) on all commands registered by this mod.
+This is equivalent to calling [`command_disable`](#dmfmodcommand_disable) on all commands registered by this mod.
 
 
 <!--========================================================================-->
 ### `DMFMod:enable_all_commands`
 Re-enables all disabled chat commands registered by this mod.
 
-This is equivalent to calling [`command_enable`](#VMFModcommand_enable) on all commands registered by this mod.
+This is equivalent to calling [`command_enable`](#dmfmodcommand_enable) on all commands registered by this mod.
 
 
 <!--========================================================================-->
