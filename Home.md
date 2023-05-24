@@ -3,7 +3,7 @@ To see the DMF docs, head over to https://dmf-docs.darkti.de/
 This wiki is a Work In Progress. Contributions are welcome to finish it off and clean it up!
 
 ## TODO
- - [ ] replace all references to vermintide/vmf with darktide/dmf
+ - [x] replace all references to vermintide/vmf with darktide/dmf
  - [ ] remove references to no longer supported features of VMF (e.g. mutators)
  - [ ] add a getting started modding page
  - [x] end user setup page
