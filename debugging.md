@@ -34,7 +34,7 @@ Dumps a table to the game log. It can be effectively used with the developer con
 
 + `dumped_object` _[table]_ Table to inspect.
 + `dumped_object_name` _[string?]_ Optional string with the table name.
-+ `max_depth` _[number]_ How many levels of nested tables will be dumped.
++ `max_depth` _[number?]_ How many levels of nested tables will be dumped.
 
 <!--========================================================================-->
 ### `DMFMod:dump_to_file`
@@ -42,10 +42,8 @@ Dumps a table to the game log. It can be effectively used with the developer con
 
 Dumps a table to a JSON file.
 
-!> **This method is currently broken in Vermintide 2, because writing to files was stripped.**
-
 **Parameters**
 
 + `dumped_object` _[table]_ Table to inspect.
-+ `object_name` _[string]_ Name of the file without the extension.
-+ `max_depth` _[number]_ How many levels of nested tables will be dumped.
++ `object_name` _[string?]_ Name of the file without the extension.
++ `max_depth` _[number?]_ How many levels of nested tables will be dumped.
