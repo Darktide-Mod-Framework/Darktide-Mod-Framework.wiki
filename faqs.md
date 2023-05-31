@@ -21,7 +21,7 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 
 1. Open the location of the logs in the File Explorer. [See below for how.](#where-can-I-find-the-game-logs)
 1. Order the files by _Date modified_. You should find one that closely matches with the time of the crash.
-1. Upload it somewhere (e.g. [pastebin.com](https://pastebin.com), [send.firefox.com](https://send.firefox.com/), Dropbox, Google Drive, etc).
+1. Upload it somewhere (e.g. directly on Discord, [pastebin.com](https://pastebin.com), [send.firefox.com](https://send.firefox.com/), Dropbox, Google Drive, etc).
 1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8), or the "Bugs" tab on the mods Nexus page.
 
 ----
