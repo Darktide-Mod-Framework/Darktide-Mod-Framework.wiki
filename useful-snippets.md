@@ -55,6 +55,11 @@ end
 ```
 This lets you view the game in other languages without needing to change your system language 
 
+
+***
+**Sample Custom View** [Boilerplate](https://github.com/ronvoluted/darktide-mods/tree/main/CustomViewBoilerplate) from [Seventeen Ducks in a trenchcoat](https://github.com/ronvoluted)
+***
+
 # General terminology
 ### Husks 
 Husks are the "marionette mirror" of a unit that is controlled by a remote peer.
