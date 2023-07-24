@@ -36,6 +36,7 @@ Note that the AppData folder is _hidden_ by default, so it might not be visible 
 
 You can quickly access this location by opening a Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>) and pasting: `%AppData%\Fatshark\Darktide\console_logs`.
 
+----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
 Go to your user settings file at `%AppData%\Fatshark\Darktide\user_settings.config` and update the hotkey assigned back to f4
 ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/639617e2-a90b-450a-9b55-6abcf9a2dffc)
