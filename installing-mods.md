@@ -14,3 +14,6 @@
 8. So every time you download a mod, drop it into the mods folder, and then type the folder name exactly as it is, into the mod_load_order.txt file.
 9. Here's another GIF, with a few other mods: ![](https://i.imgur.com/ykawFMG.gif)
 10. Done! Check the new "Mod Options" inside Darktide, in the [ESC] menu. 
+
+## Additional notes
+* If the above is still not working, check that your anti-virus does not have the files quarantined or blocked
