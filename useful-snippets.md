@@ -66,3 +66,13 @@ Husks are the "marionette mirror" of a unit that is controlled by a remote peer.
 The common case is the player, as the main/controlling version of a player is naturally on the machine that particular human is sitting in front of, while everyone else sees a "mirror" of that, which isn't controlled locally, but from the remote machine
 ### Entity
 An Entity is a "discrete thing that exists". Units with or without script extensions are entities, but so are light sources, static units in the level, collision volumes, ... An entity can even be an empty thing that merely exists to mark a position for something else (e.g. like the "Empty" in Blender that doesn't have any vertices of its own, but still behaves like an object in the scene)
+
+### Widgets, Passes, Scenegraphs
+A view is composed of widgets and widgets are composed of passes. Widgets are single pieces of UI (e.g. the stamina bar) while passes are the different components of those widgets (e.g. the individual bars, the text "STAMINA," the percentage text, etc.)
+Widgets are placed via a scenegraph, which is a hierarchical collection of nodes that act as anchors for said widgets and describes the visual layout of the view.
+Widget definitions are typically placed in a definitions table (alongside the associated scenegraph definition), and created using `UIWidget.create_definition`, which is where passes come into play.
+A widget is composed of one or more passes that each define an individual aspect of the widget (a texture, rectangle, triangle, simple logic, text, etc.). You can dig into `UIPasses `to see what pass types there are and how they can be configured.
+
+This definitions table is supplied to `BaseView.init` (via `[class].super.init` calls), which automates the creation of the scenegraph and any widgets defined there. You can manually define and create more widgets yourself, of course.
+
+A view element is essentially a collection of widgets and associated logic that together comprise a single (usually modular) component of a larger view
