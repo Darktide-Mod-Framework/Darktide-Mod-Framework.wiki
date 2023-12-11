@@ -30,32 +30,6 @@ Is this mod toggable on and off?
 
 
 <!--========================================================================-->
-### `is_mutator`
-+ Type: _[boolean]_
-+ Default: `false`
-
-Is this mod a mutator?
-
-Mutators are always [toggable](#is_togglable).
-
-
-<!--========================================================================-->
-### `mutator_settings`
-+ Type: _[table]_
-+ Default: `{}`
-
-Extra mutator settings. See [Mutators](mutators.md#mutator-settings)
-
-
-<!--========================================================================-->
-### `options`
-+ Type: _[table]_
-+ Default: `{}`
-
-Mod widget options definitions. See [Widgets](widgets)
-
-
-<!--========================================================================-->
 ### `allow_rehooking`
 + Type: _[boolean]_
 + Default: `false`
