@@ -13,6 +13,7 @@
   + [Events](events)
   + [Globals](globals)
   + [Hooks](hooks)
+  + [HUD Elements](hud-elements)
   + [Localization](localization)
   + [Logging](logging)
   + [Mod Data](mod-data)
