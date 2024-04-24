@@ -67,6 +67,8 @@ ExampleElement = class("ExampleElement", "HudElementBase")
 function ExampleElement:init(parent, draw_layer, start_scale)
   ExampleElement.super.init(parent, draw_layer, start_scale, Definitions)
 end
+
+return ExampleElement
 ```
 
 ### Element Registration
