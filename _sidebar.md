@@ -5,7 +5,7 @@
   + [Creating Mods](creating-mods)
   + [FAQs](faqs)
   + [Useful Snippets](useful-snippets)
-  + [Fatshark's Lua Optimization Guide](Fatshark-%E2%80%90-Optimizing-Lua-Guide)
+  + [Fatshark's Lua Optimization Guide](Fatshark-%E2%80%90-Lua-Optomizing-Guide)
 
 + **DMF API reference**
 
