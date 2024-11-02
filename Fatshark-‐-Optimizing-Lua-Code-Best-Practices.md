@@ -26,7 +26,7 @@ Table of contents
 
     3.3 [Use a local to avoid repeated global/table lookups.](#use-a-local-to-avoid-repeated-globaltable-lookups)
 
-    3.4 [Prefer numeric for-loops over ipairs to iterate over arrays.](#prefer-numeric-for--loops-over-ipairs-to-iterate-over-arrays)
+    3.4 [Prefer numeric for-loops over ipairs to iterate over arrays.](#prefer-numeric-for-loops-over-ipairs-to-iterate-over-arrays)
 
     3.5 [Take advantage of BC specialization.](#take-advantage-of-bc-specialization)
 
