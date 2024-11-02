@@ -30,7 +30,7 @@ Table of contents
 
     3.5 [Take advantage of BC specialization.](#take-advantage-of-bc-specialization)
 
-    3.6 [Avoid creating too many single-use locals.](#avoid-creating-too-many-single--use-locals)
+    3.6 [Avoid creating too many single-use locals.](#avoid-creating-too-many-single-use-locals)
 
     3.7 [When writing if-else or if-elseif, put the most common occurring case(s) first.](#when-writing-if-else-or-if-elseif-put-the-most-common-occurring-cases-first)
 
