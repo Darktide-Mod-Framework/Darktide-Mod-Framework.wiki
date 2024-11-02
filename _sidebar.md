@@ -5,6 +5,7 @@
   + [Creating Mods](creating-mods)
   + [FAQs](faqs)
   + [Useful Snippets](useful-snippets)
+  + [Fatshark's Lua Best Practices]()
 
 + **DMF API reference**
 
