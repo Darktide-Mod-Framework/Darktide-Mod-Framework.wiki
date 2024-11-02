@@ -20,7 +20,7 @@ Table of contents
 
 3. [Optimization guidelines](#optimization-guidelines)
 
-    3.1 [Specify the shape of tables at creation.](#specify-the-shape-of-the-tables-at-creation)
+    3.1 [Specify the shape of tables at creation.](#specify-the-shape-of-tables-at-creation)
 
     3.2 [Avoid creating new tables except for during setup.](#avoid-creating-new-tables-except-for-during-setup)
 
