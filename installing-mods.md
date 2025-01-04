@@ -9,7 +9,7 @@
 7. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
     1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the folder into the same `mods` folder as you put `dmf`
     2. Make sure that the folder structure looks like 
-            ![](https://i.imgur.com/iZUSOL4.png) 
+            ![image](https://i.imgur.com/iZUSOL4.png) 
        with no subfolders between the mod named folder and the scripts folder
     3. In order for the mod to load, you must type the folder name (in this case `PreviewCosmetics`) into the `mod_load_order.txt` file located inside the `mods` folder
     4. Remember to save the file
@@ -22,4 +22,4 @@
 * If the above is still not working, check that your anti-virus does not have the files quarantined or blocked
 * Microsoft Store players might find the files in a folder similar to this 
 ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
-* A guide for Gamepass is [here](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
+* A guide for Gamepass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
