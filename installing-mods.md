@@ -5,12 +5,14 @@
 3. Go into your game folder and run the file `toggle_darktide_mods.bat`. It will patch the game to load mods. There is no confirmation, other than a command prompt window that quickly opens and closes. ![](https://i.imgur.com/q4dT61m.gif)
 4. Download the Darktide Mod Framework (DMF) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/8
 5. Open the `Darktide Mod Framework-x-xx-x-xx.zip` file and extract all the files into it the `mods` folder in your game folder ![](https://i.imgur.com/fKh2B5j.gif)
-6. Now you need to install the mods. It's not quite as automatic as the other
+6. Now you need to install the mods. It's not quite as automatic as the other steps.
 7. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
     1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the folder into the same `mods` folder as you put `dmf`
     2. Make sure that the folder structure looks like 
-            ![image](https://i.imgur.com/iZUSOL4.png) 
-       with no subfolders between the mod named folder and the scripts folder
+            ![modFolderStructure](https://github.com/user-attachments/assets/05f339f8-4f38-48a2-8cd0-522bb1e2e5ef)
+       with no subfolders between the `scripts` folder and the `<Mod Name>.mod` file (with <Mod Name> being exactly the same as the mod folder's name, see the blue boxes in the above image)
+       - Though this image uses the Scoreboard mod as a reference, the structure is the same as in the PreviewCosmetics mod as well as the vast majority of mods
+       - Your operating system may misidentify the `<Mod Name>.mod` file as a Movie Clip or something. It doesn't matter what, as long as the .mod extension is present. If it's not, ensure that you have enabled viewing file extensions in your file explorer.
     3. In order for the mod to load, you must type the folder name (in this case `PreviewCosmetics`) into the `mod_load_order.txt` file located inside the `mods` folder
     4. Remember to save the file
     5. Before you panic, check out the GIF below. Fortunately, it's not that difficult. ![](https://i.imgur.com/Zpf8OSh.gif)
