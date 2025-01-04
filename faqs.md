@@ -1,7 +1,7 @@
 # FAQs
 
-## The game updated and mods stopped working. Is are they broken?
-After every update the game needs patching to load mods again. Try rerunning `toggle_darktide_mods.bat`. If it continues not working report your issue in the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8).
+## The game updated and mods stopped working. Are they broken?
+After every update, the game needs to be patched to load mods again. Rerun `toggle_darktide_mods.bat`. If it still does not work, report your issue in the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8).
 
 ----
 ## I think a mod is crashing me! How do I find out which one is to blame?
@@ -19,9 +19,9 @@ If there are no matches, then either the problem is more deeply rooted or anothe
 ## How do I report mod errors?
 The error you see after a crash usually isn't enough to determine the cause. Thankfully, the game writes a detailed log of what went wrong.
 
-1. Open the location of the logs in the File Explorer. [See below for how.](#where-can-I-find-the-game-logs)
+1. Open the location of the game logs in the File Explorer. [See below for how.](#where-can-I-find-the-game-logs)
 1. Order the files by _Date modified_. You should find one that closely matches with the time of the crash.
-1. Upload it somewhere (e.g. directly on Discord, [pastebin.com](https://pastebin.com), [send.firefox.com](https://send.firefox.com/), Dropbox, Google Drive, etc).
+1. Upload it somewhere (e.g. directly on Discord, [pastebin.com](https://pastebin.com), Dropbox, Google Drive, etc).
 1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8), or the "Bugs" tab on the mods Nexus page.
 
 ----
