@@ -22,7 +22,8 @@
 10. Done! Check the new "Mod Options" inside Darktide, in the [ESC] menu. 
 
 ## Additional notes
-* If the above is still not working, check that your anti-virus does not have the files quarantined or blocked
-* Microsoft Store players might find the files in a folder similar to this 
-![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
+* If the steps above fail, check that your anti-virus does not have the files quarantined or blocked
+* Microsoft Store players might find the game files in a folder similar to one of the following:
+    * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
+    * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
 * A guide for Gamepass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
