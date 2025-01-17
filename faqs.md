@@ -22,22 +22,27 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 1. Open the location of the game logs in the File Explorer. [See below for how.](#where-can-I-find-the-game-logs)
 1. Order the files by _Date modified_. You should find one that closely matches with the time of the crash.
 1. Upload it somewhere (e.g. directly on Discord, [pastebin.com](https://pastebin.com), Dropbox, Google Drive, etc).
-1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8), or the "Bugs" tab on the mods Nexus page.
+1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8), or the "Bugs" tab on the mod's Nexus page.
 
 ----
 ## Where can I find the game logs?
 Game logs are stored inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. For example, if your Windows username is `Hadron` they would be located at:
 
 ```
-C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\console_logs
+C:\Users\Hadron\AppData\Roaming\Fatshark\MicrosoftStore\Darktide\console_logs
 ```
+
+The Microsoft Store version stores logs at `%AppData%\Fatshark\MicrosoftStore\Darktide\console_logs`.
 
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer.
 
-You can quickly access this location by opening a Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>) and pasting: `%AppData%\Fatshark\Darktide\console_logs`.
+You can quickly access this location by opening Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>), then pasting: `%AppData%\Fatshark\Darktide\console_logs`.
 
 ----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
-Go to your user settings file at `%AppData%\Fatshark\Darktide\user_settings.config` and update the hotkey assigned back to f4
+1. Go to `%AppData%\Fatshark\Darktide\`
+2. Open the file named `user_settings.config`, using any text editor (such as Notepad)
+3. Find the pictured section, and set the assigned hotkey back to f4
+
 ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/639617e2-a90b-450a-9b55-6abcf9a2dffc)
  
