@@ -39,6 +39,16 @@ Note that the AppData folder is _hidden_ by default, so it might not be visible 
 You can quickly access this location by opening Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>), then pasting: `%AppData%\Fatshark\Darktide\console_logs`.
 
 ----
+## Where are mod settings stored?
+Mod settings are stored inside the `user_settings.config` file under the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. For example, if your Windows username is `Hadron` they would be located at:
+
+```
+C:\Users\Hadron\AppData\Roaming\Fatshark\MicrosoftStore\Darktide\user_settings.config
+```
+
+Search the file for `mods_settings` or the name of the mod you're looking for.
+
+----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
 1. Go to `%AppData%\Fatshark\Darktide\`
 2. Open the file named `user_settings.config`, using any text editor (such as Notepad)
