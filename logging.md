@@ -24,6 +24,18 @@ Here's a quick summary of all the log levels:
 
 
 <!--========================================================================-->
+### `DMFMod:notify`
+Log an echo message.
+
+A message to the user that appears in the notifications bar (right side of the screen).
+
+**Parameters**
+
++ `message` _[string]_ String message.
++ `...` _[any]_ Formatting parameters.
+
+
+<!--========================================================================-->
 ### `DMFMod:echo`
 Log an echo message.
 
@@ -32,6 +44,17 @@ A message to the user.
 **Parameters**
 
 + `message` _[string]_ String message.
++ `...` _[any]_ Formatting parameters.
+
+<!--========================================================================-->
+### `DMFMod:echo_localized`
+Log an echo message.
+
+A localizable message to the user.
+
+**Parameters**
+
++ `localization_id` _[variable]_ Variable name for a string message stored in `<mod_name>_localization.lua`.
 + `...` _[any]_ Formatting parameters.
 
 
