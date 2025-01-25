@@ -34,16 +34,16 @@ This happens when either:
 
 <!--========================================================================-->
 ### `on_game_state_changed`
-Callback executed when the game state changes.
+Callback executed when the game state changes. Game state names can be found in the source code under `scripts/game_states/game`.
 
 **Parameters**
 
 + `status` _[string]_ Either `"enter"` or `"exit"`.
 + `state_name` _[string]_ New state being entered. Usually one of the following:
-  + `"StateSplashScreen"`: Initial loading and splash screens.
+  + `"StateSplash"`: Initial loading and splash screens.
+  + `"StateMainMenu"`: Character select screen.
   + `"StateLoading"`: Loading screen.
-  + `"StateIngame"`: Inside a level or the inn/keep.
-  + `"StateDemoEnd"`: Special state after a `GameModeDemo` ends. 
+  + `"StateGameplay"`: In a mission, Mourningstar hub, Psykhanium, etc.
 
 
 <!--========================================================================-->
@@ -80,7 +80,7 @@ Callback executed when the mod is enabled.
 ### `on_disabled`
 Callback executed whenever the mod is disabled.
 
-> This callback is only executed for toggable mods. When this callback is executed, all hooks and chat commands will already have been disabled. You can re-enable them here to counteract this behaviour.
+> This callback is only executed for togglable mods. When this callback is executed, all hooks and chat commands will already have been disabled. You can re-enable them here to counteract this behaviour.
 
 **Parameters**
 
