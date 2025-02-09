@@ -67,7 +67,7 @@ Then fill in the widget settings. All widgets will use the following data option
 ## Widget types
 ### Group
 
-This widget doesn't do anything by itself. It just groups other widgets.
+Widget that groups other widgets.
 
 ```lua
 {
@@ -77,7 +77,9 @@ This widget doesn't do anything by itself. It just groups other widgets.
 }
 ```
 
-This is the only widget that doesn't do anything with its setting. It's needed only for widget identifying.
+**Options**
+
+There are no options because this widget type doesn't do anything with its setting. However, it still requires a `setting_id` for identification. Other widgets are grouped by being placed in the `sub_widgets` table, making them children of the group widget.
 
 ~~Child widgets can be hidden only by widget collapsing.~~
 
