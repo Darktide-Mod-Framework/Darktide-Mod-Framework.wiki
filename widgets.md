@@ -36,10 +36,7 @@ return {
 }
 ```
 
-<!--========================================================================-->
-## Widget types
-
-Generic widget data specific for all widgets (with few exceptions).
+Then fill in the widget settings. All widgets will use the following data options unless stated otherwise.
 
 ```lua
 {
@@ -47,7 +44,7 @@ Generic widget data specific for all widgets (with few exceptions).
   type          = "group/checkbox/dropdown/keybind/numeric",
   title         = "title_localization_id",
   tooltip       = "tooltip_localization_id",
-  default_value = --[[value]],  -- all widgets, except 'group'
+  default_value = --[[value]],  -- all widgets except 'group'
   sub_widgets   = { --[[...]] } -- 'group', 'checkbox', 'dropdown' widgets
 }
 ```
@@ -64,6 +61,27 @@ Generic widget data specific for all widgets (with few exceptions).
 
 > Because `setting_id` is already used to localize the title and tooltip, it is advised to not specify `title` and `tooltip`; specifying these options only adds visual clutter. These options will be skipped in the following examples.
 
+
+<!--========================================================================-->
+## Widget types
+### Group
+
+This widget doesn't do anything by itself. It just groups other widgets.
+
+```lua
+{
+  setting_id  = "setting_id",
+  type        = "group",
+  sub_widgets = { --[[...]] }
+}
+```
+
+This is the only widget that doesn't do anything with its setting. It's needed only for widget identifying.
+
+Child widgets can be hidden only by widget collapsing.
+
+
+<!--========================================================================-->
 ### Checkbox
 + Setting type: _[boolean]_
 
@@ -114,24 +132,6 @@ Widget that allows to have 2 and more options to be picked from.
   + `value` Widget's setting will be set to this value, when this option is picked.
   + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
   + `show_widgets` _[table?]_ Table with indices of sub_widgets that will become visible, when this option is picked. If not specified, all sub_widgets will be hidden.
-
-
-<!--========================================================================-->
-### Group
-
-This widget doesn't do anything by itself. It just groups other widgets.
-
-```lua
-{
-  setting_id  = "setting_id",
-  type        = "group",
-  sub_widgets = { --[[...]] }
-}
-```
-
-This is the only widget that doesn't do anything with its setting. It's needed only for widget identifying.
-
-Child widgets can be hidden only by widget collapsing.
 
 
 <!--========================================================================-->
