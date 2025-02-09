@@ -66,6 +66,7 @@ Then fill in the widget settings. All widgets will use the following data option
 <!--========================================================================-->
 ## Widget types
 ### Group
++ Setting type: _N/A_
 
 Widget that groups other widgets.
 
