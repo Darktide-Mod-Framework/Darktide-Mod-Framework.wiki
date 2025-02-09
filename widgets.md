@@ -44,15 +44,15 @@ Then fill in the widget settings. All widgets will use the following data option
   type          = "group/checkbox/dropdown/keybind/numeric",
   title         = "title_localization_id",
   tooltip       = "tooltip_localization_id",
-  default_value = --[[value]],  -- all widgets except 'group'
-  sub_widgets   = { --[[...]] } -- 'group', 'checkbox', 'dropdown' widgets
+  default_value = --[[value]],  -- all except for 'group'
+  sub_widgets   = { --[[...]] } -- 'group', 'checkbox', 'dropdown'
 }
 ```
 
 **Options**
 
-+ `setting_id` _[string]_ Setting's identifier which will be used to save the value currently picked in this widget as the regular setting. If `title` and `tooltip` are not specified, the localization_id values will come from `setting_id` and `setting_id .. "_description"`, respectively. 
-+ `type` _[string]_ Widget type.
++ `setting_id` _[string]_ Identifier for the setting that the currently selected value will be saved to. If `title` and `tooltip` are not specified, the localization_id values will come from `setting_id` and `setting_id .. "_description"`, respectively. 
++ `type` _[string]_ Determines how the user chooses values in the Mod Options menu. For example, `checkbox` allows the user to toggle between "On" and "Off".
 + `title` _[string]_ Optional. Localization id of the widget's title.
 + `tooltip` _[string]_ Optional. Localization id of the widget's tooltip. Tooltips appear when the user hovers over the widget.
 + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
