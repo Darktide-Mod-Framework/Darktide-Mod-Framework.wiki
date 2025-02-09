@@ -100,7 +100,7 @@ Simple togglable widget with two states (on/off).
 
 Child widgets will be hidden when widget's setting is set to `false`.
 
-!> **Holdover from VMF. The checkbox widget type is not yet implemented in DMF. Contributions welcome!**
+!> **Holdover from VMF. Hiding child widgets is not yet implemented in DMF. Contributions welcome!**
 
 
 <!--========================================================================-->
