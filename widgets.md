@@ -54,15 +54,15 @@ Generic widget data specific for all widgets (with few exceptions).
 
 **Options**
 
-+ `setting_id` _[string]_ Setting's identifier which will be used to save the value currently picked in this widget as the regular setting. This string will be also used as localization_id for widget's title, if `title` is not specified, and `setting_id .. "_description"` as tooltip's localization_id, if `tooltip` is not specified.
++ `setting_id` _[string]_ Setting's identifier which will be used to save the value currently picked in this widget as the regular setting. If `title` and `tooltip` are not specified, the localization_id values will come from `setting_id` and `setting_id .. "_description"`, respectively. 
 + `type` _[string]_ Widget type.
 + `title` _[string]_ Optional. Localization id of the widget's title.
-+ `tooltip` _[string]_ Optional. Localization id of the widget's tooltip.
++ `tooltip` _[string]_ Optional. Localization id of the widget's tooltip. Tooltips appear when the user hovers over the widget.
 + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
-+ `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: 'group' widget does not require `default_value`)
++ `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: widgets of type 'group' do not require `default_value`)
 + `sub_widgets` _[table]_ Child widgets of current widget. They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.
 
-> It is advised to not specify `title` and `tooltip`, as it will add more visual clutter without any benefits, since `setting_id` is already used to localize the title and tooltip. So in the next examples they will be skipped.
+> Because `setting_id` is already used to localize the title and tooltip, it is advised to not specify `title` and `tooltip`; specifying these options only adds visual clutter. These options will be skipped in the following examples.
 
 ### Checkbox
 + Setting type: _[boolean]_
