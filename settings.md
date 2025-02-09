@@ -1,6 +1,6 @@
 # Settings
 
-DMF has a built-in settings manager, through which you can provide a way for users to configure your mod, and persist those settings between sessions.
+DMF has a built-in settings manager, which allows you to provide ways for users to configure your mod and allows those settings to persist between sessions.
 
 + **Settings are namespaced.** Two mods can define a setting with the same name and they will be independent of each other.
 + **Only [JSON](http://www.json.org) serializable types can be stored.** See the table below for the equivalent types between Lua and JSON.
@@ -9,11 +9,11 @@ DMF has a built-in settings manager, through which you can provide a way for use
 
       %AppData%\Fatshark\Darktide\user_settings.config
 
-+ **Settings are not immediately flushed when changed.** The following events trigger a settings flush.
++ **Settings are not immediately flushed when changed.** The following events trigger a settings flush:
   + The game state changes.
   + Mods are reloaded.
   + The mod options menu is closed.
-+ **Storing and retrieving tables is slow.** Tables are cloned every time they are accessed. So try to save them only when your mod is about to be unloaded, and retrieve them when mod is loaded.
++ **Storing and retrieving tables is slow.** Tables are cloned every time they are accessed. Try to save them only when your mod is about to be unloaded, and try to retrieve them only when mod is loaded.
 
 
 
