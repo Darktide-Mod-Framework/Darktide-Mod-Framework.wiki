@@ -57,10 +57,11 @@ Then fill in the widget settings. All widgets will use the following data option
 + `tooltip` _[string]_ Optional. Localization id of the widget's tooltip. Tooltips appear when the user hovers over the widget.
 + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
 + `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: widgets of type 'group' do not require `default_value`)
-+ `sub_widgets` _[table]_ Child widgets of current widget. They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.
++ `sub_widgets` _[table]_ Child widgets of current widget. ~~They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.~~
 
 > Because `setting_id` is already used to localize the title and tooltip, it is advised to not specify `title` and `tooltip`; specifying these options only adds visual clutter. These options will be skipped in the following examples.
 
+!> **Hiding child widgets is not yet implemented in DMF. Any mentions of this on this page are holdovers from VMF. Contributions welcome!**
 
 <!--========================================================================-->
 ## Widget types
@@ -78,7 +79,7 @@ This widget doesn't do anything by itself. It just groups other widgets.
 
 This is the only widget that doesn't do anything with its setting. It's needed only for widget identifying.
 
-Child widgets can be hidden only by widget collapsing.
+~~Child widgets can be hidden only by widget collapsing.~~
 
 
 <!--========================================================================-->
@@ -98,9 +99,7 @@ Simple togglable widget with two states (on/off).
 
 **Options**
 
-Child widgets will be hidden when widget's setting is set to `false`.
-
-!> **Holdover from VMF. Hiding child widgets is not yet implemented in DMF. Contributions welcome!**
+~~Child widgets will be hidden when widget's setting is set to `false`.~~
 
 
 <!--========================================================================-->
