@@ -1,10 +1,10 @@
 # Commands
 
-This module makes it easy to create custom chat commands.
+Provides methods to create custom chat commands.
 
 Chat commands are instructions prefixed by `'/'` that the user can execute by typing into the chat window.
 
-!> **When a toggable mod is disabled, all of its commands are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
+!> **When a toggable mod is disabled, all of its commands are disabled.** If this isn't desired, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
 
 
 <!--========================================================================-->
@@ -25,7 +25,7 @@ It is recommended that you [localize](localization.md) the command description.
 
 + `command_name` _[string]_ Command name, without the leading `/`.
   Should contain only alphanumeric characters and underscores.
-+ `command_description` _[string?]_ Short command description. Can include newlines (`'\n'`).
++ `command_description` _[string]_ Short command description. Can include newlines (`'\n'`), but some have reported that this can cause UI issues.
 + `command_function` _[function]_ Command handler.
   + `...` _[string]_ Command arguments.
 
