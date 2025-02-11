@@ -66,7 +66,7 @@ This is the core function that allows modders to alter any behaviour of Darktide
 
 !> **Handlers are NOT executed in protected mode.** Any uncaught error inside a hook handler will **crash the game**. Before using `hook`, check if [hook_safe](#DMFModhook_safe) can suit your needs.
 
-> **Each mod can only hook into a function once.** Hooking into the same function twice wil lhave no effect, unless the mod specifically tags itself to [`allow_rehooking`](mod-data.md#allow_rehooking).
+> **Each mod can only hook into a function once.** Hooking into the same function twice will have no effect, unless the mod specifically tags itself to [`allow_rehooking`](mod-data.md#allow_rehooking).
 
 The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until the game enters `StateIngame` for the first time.
 
