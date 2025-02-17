@@ -43,8 +43,10 @@ You can quickly access this location by opening Windows File Explorer, selecting
 Mod settings are stored inside the `user_settings.config` file under the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. For example, if your Windows username is `Hadron` they would be located at:
 
 ```
-C:\Users\Hadron\AppData\Roaming\Fatshark\MicrosoftStore\Darktide\user_settings.config
+C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\user_settings.config
 ```
+
+The Microsoft Store version stores settings at `%AppData%\Fatshark\MicrosoftStore\Darktide\user_settings.config`.
 
 Search the file for `mods_settings` or the name of the mod you're looking for.
 
