@@ -50,6 +50,8 @@ The Microsoft Store version stores settings at `%AppData%\Fatshark\MicrosoftStor
 
 Search the file for `mods_settings` or the name of the mod you're looking for.
 
+This file also contains options for the game's settings which are accessed through the Options menu, and this occasionally leads to users losing their mod settings when the file is wiped because the game resets its settings (typically during major patches). Because of this, common practice is to create a backup of this file every once in a while to preserve your mod settings.
+
 ----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
 1. Go to `%AppData%\Fatshark\Darktide\`
