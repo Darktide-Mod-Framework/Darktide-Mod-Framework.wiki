@@ -27,3 +27,4 @@
     * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
     * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
 * A guide for Gamepass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
+* Linux users can follow the guide as is, except for step 3. There are a few alternative methods for this, one of which is using the [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). Run this binary by executing `./tools/dtkit-patch --patch bundle` through the terminal while the Darktide game folder is the current working directory.
