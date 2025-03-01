@@ -29,7 +29,7 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 Game logs are stored inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. For example, if your Windows username is `Hadron` they would be located at:
 
 ```
-C:\Users\Hadron\AppData\Roaming\Fatshark\MicrosoftStore\Darktide\console_logs
+C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\console_logs
 ```
 
 The Microsoft Store version stores logs at `%AppData%\Fatshark\MicrosoftStore\Darktide\console_logs`.
