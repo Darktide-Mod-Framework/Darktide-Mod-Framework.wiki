@@ -9,7 +9,7 @@
 5. Open the `Darktide Mod Framework-x-xx-x-xx.zip` file and extract all the files into it the `mods` folder in your game folder ![](https://i.imgur.com/fKh2B5j.gif)
 6. Now you need to install the mods. It's not quite as automatic as the other steps.
 7. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
-    1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the folder into the same `mods` folder as you put `dmf`
+    1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the `PreviewCosmetics` folder into the same `mods` folder as you put `dmf`
     2. Make sure that the folder structure looks like the image below, with no subfolders between the `scripts` folder and the `<Mod Name>.mod` file (where \<Mod Name\> is the folder name, see the blue boxes in the mentioned image)
 ![modFolderStructure](https://github.com/user-attachments/assets/05f339f8-4f38-48a2-8cd0-522bb1e2e5ef)
        - Though this image uses the Scoreboard mod as a reference, the structure is the same as in the PreviewCosmetics mod as well as the vast majority of mods
