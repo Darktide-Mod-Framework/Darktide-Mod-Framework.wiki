@@ -81,6 +81,19 @@ This is equivalent to calling [`command_enable`](#dmfmodcommand_enable) on all c
 
 
 <!--========================================================================-->
+## Built-in DMF Commands
+
+### `DMFMod:clean_chat_notifications`
+If there are notifications when this command is called, it triggers Darktide's notification clear function, which removes all events from the notifications pop-up bar on the right side of the screen. 
+
+Called by `/clean_chat_notifications`. It's typically used to clear excessive error messages.
+
+### `DMFMod:clean_chat_history`
+When DMF is set to track chat command history, calling this empties that list.
+
+Called by `/clean_chat_history`.
+
+<!--========================================================================-->
 ## Example
 
 This example adds a `/delayed` command that sends chat messages after a short delay.
