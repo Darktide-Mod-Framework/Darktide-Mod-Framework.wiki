@@ -56,7 +56,7 @@ Then fill in the widget settings. All widgets will use the following data option
 + `title` _[string]_ Optional. Localization id of the widget's title.
 + `tooltip` _[string]_ Optional. Localization id of the widget's tooltip. Tooltips appear when the user hovers over the widget.
 + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
-+ `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: widgets of type 'group' do not require `default_value`)
++ `default_value` _[boolean | number | string]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: widgets of type 'group' do not require `default_value`)
 + `sub_widgets` _[table]_ Child widgets of current widget. ~~They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.~~
 
 > Because `setting_id` is already used to localize the title and tooltip, it is advised to not specify `title` and `tooltip`; specifying these options only adds visual clutter. These options will be skipped in the following examples.
