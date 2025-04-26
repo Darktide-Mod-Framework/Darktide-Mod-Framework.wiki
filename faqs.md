@@ -65,7 +65,7 @@ This file also contains options for the game's settings which are accessed throu
 
 ----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
-1. Go to `%AppData%\Fatshark\Darktide\` ([see above for help locating this folder.](what-is-and-where-is-the-appdata-folder))
+1. Go to `%AppData%\Fatshark\Darktide\` ([see above for help locating this folder](what-is-and-where-is-the-appdata-folder))
 2. Open the file named `user_settings.config`, using any text editor (such as Notepad)
 3. Find the pictured section, and set the assigned hotkey back to f4
 
