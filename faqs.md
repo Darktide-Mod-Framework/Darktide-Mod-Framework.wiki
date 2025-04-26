@@ -40,7 +40,12 @@ Linux users, who run Darktide through Steam using Proton compatibility, can find
 
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer.
 
-You can quickly access this location by opening Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>), then pasting: `%AppData%\Fatshark\Darktide`.
+You can quickly access this location by 
+1. Opening Windows File Explorer
+2. Selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>)
+3. Pasting `%AppData%\Fatshark\Darktide` then pressing <kbd>Enter</kbd>
+
+Alternatively, you can open the Windows Run dialogue (shortcut: <kbd>Windows</kbd> + <kbd>R</kbd>), then paste: `%AppData%\Fatshark\Darktide`, and press <kbd>Enter</kbd>.
 
 ----
 ## Where can I find the game logs?
