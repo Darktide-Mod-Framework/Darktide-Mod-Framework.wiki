@@ -34,6 +34,8 @@ C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\console_logs
 
 The Microsoft Store version stores logs at `%AppData%\Fatshark\MicrosoftStore\Darktide\console_logs`.
 
+Linux users running Darktide through Steam with Proton compatibility can find logs at `<Steam Library Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/console_logs/`.
+
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer.
 
 You can quickly access this location by opening Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>), then pasting: `%AppData%\Fatshark\Darktide\console_logs`.
@@ -42,7 +44,7 @@ Also note that a game log is generated every time the game is launched.
 
 ----
 ## Where are mod settings stored?
-Mod settings are stored inside the `user_settings.config` file under the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. For example, if your Windows username is `Hadron` they would be located at:
+Mod settings are stored within the `user_settings.config` file inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. For example, if your Windows username is `Hadron` they would be located at:
 
 ```
 C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\user_settings.config
