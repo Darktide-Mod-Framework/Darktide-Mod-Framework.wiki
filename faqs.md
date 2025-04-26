@@ -49,7 +49,7 @@ Alternatively, you can open the Windows Run dialogue (shortcut: <kbd>Windows</kb
 
 ----
 ## Where can I find the game logs?
-Game logs (also called "console logs") are stored within the `console_logs` folder inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. [See above for help locating the AppData folder.](what-is-and-where-is-the-appdata-folder)
+Game logs (also called "console logs") are stored within the `console_logs` folder inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. [See above for help locating the AppData folder.](#what-is-and-where-is-the-appdata-folder)
 
 Note that a game log is generated every time the game is launched. 
 
@@ -57,7 +57,7 @@ The log's name will begin with `console-yyyy-mm-dd-hh.mm.ss-xxxxxxxxxx.log`, whe
 
 ----
 ## Where are mod settings stored?
-Mod settings are stored within the `user_settings.config` file inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. [See above for help locating the AppData folder.](what-is-and-where-is-the-appdata-folder)
+Mod settings are stored within the `user_settings.config` file inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. [See above for help locating the AppData folder.](#what-is-and-where-is-the-appdata-folder)
 
 Search the file for `mods_settings` or the name of the mod you're looking for.
 
@@ -65,7 +65,7 @@ This file also contains options for the game's settings which are accessed throu
 
 ----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
-1. Go to `%AppData%\Fatshark\Darktide\` ([see above for help locating this folder](what-is-and-where-is-the-appdata-folder))
+1. Go to `%AppData%\Fatshark\Darktide\` ([see above for help locating this folder](#what-is-and-where-is-the-appdata-folder))
 2. Open the file named `user_settings.config`, using any text editor (such as Notepad)
 3. Find the pictured section, and set the assigned hotkey back to f4
 
