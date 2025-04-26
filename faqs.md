@@ -26,7 +26,7 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 
 ----
 ## What is and where is the AppData folder?
-The AppData folder is where Windows stores application settings. For Darktide, this folder contains settings and logs.
+The AppData folder is where Windows stores application settings. For Darktide, this folder contains game/mod settings and logs.
 
 The path to this folder depends on your Windows username. For example, if your Windows username is `Hadron` it would be located at:
 
@@ -49,9 +49,11 @@ Alternatively, you can open the Windows Run dialogue (shortcut: <kbd>Windows</kb
 
 ----
 ## Where can I find the game logs?
-Game logs are stored inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. [See above for help locating the AppData folder.](what-is-and-where-is-the-appdata-folder)
+Game logs (also called "console logs") are stored within the `console_logs` folder inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. [See above for help locating the AppData folder.](what-is-and-where-is-the-appdata-folder)
 
-Note that a game log is generated every time the game is launched.
+Note that a game log is generated every time the game is launched. 
+
+The log's name will begin with `console-yyyy-mm-dd-hh.mm.ss-xxxxxxxxxx.log`, where `yyyy-mm-dd-hh.mm.ss` is the timestamp of when the log was created, based on UTC, Coordinated Universal Time. `yyyy-mm-dd` is the date (year-month-day), and `hh.mm.ss` is the time, using a 24-hour clock (hours.minutes.seconds).
 
 ----
 ## Where are mod settings stored?
