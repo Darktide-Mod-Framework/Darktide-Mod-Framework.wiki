@@ -15,7 +15,7 @@ Here's a quick summary of all the log levels:
 | Echo Localized | Log and chat | Localizable message to the user. |
 | Error     | Log and chat      | A problem was detected, and the mod has not been able to perform some function. |
 | Warning   | Log and chat      | A problem was detected, but the the mod is still working as expected. |
-| Info      | None              | Confirmation that things are working as expected. |
+| Info      | Log               | Confirmation that things are working as expected. |
 | Debug     | None              | Detailed information for diagnosing problems. |
 
 
