@@ -49,7 +49,9 @@ Alternatively, you can open the Windows Run dialogue (shortcut: <kbd>Windows</kb
 
 ----
 ## Where can I find the game logs?
-Game logs (also called "console logs") are stored within the `console_logs` folder inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. [See above for help locating the AppData folder.](#what-is-and-where-is-the-appdata-folder)
+Game logs (also called "console logs") are stored within the `console_logs` folder inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. This folder may be in a different location for players such as those who own the Microsoft Store version of Darktide; see [above for help locating the AppData folder](#what-is-and-where-is-the-appdata-folder).
+
+Game logs are text files, so they can be uploaded, opened with Notepad, etc. 
 
 Note that a game log is generated every time the game is launched. 
 
