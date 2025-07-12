@@ -12,8 +12,8 @@
     1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the `PreviewCosmetics` folder into the same `mods` folder as you put `dmf`
     2. Make sure that the folder structure looks like the image below, with no subfolders between the `scripts` folder and the `<Mod Name>.mod` file (where \<Mod Name\> is the folder name, see the blue boxes in the mentioned image)
 ![modFolderStructure](https://github.com/user-attachments/assets/05f339f8-4f38-48a2-8cd0-522bb1e2e5ef)
-       - Though this image uses the Scoreboard mod as a reference, the structure is the same as in the PreviewCosmetics mod as well as the vast majority of mods
-       - Your operating system may misidentify the `<Mod Name>.mod` file as a Movie Clip or something. It doesn't matter what, as long as the .mod extension is present. If it's not, ensure that you have enabled viewing file extensions in your file explorer.
+       - Though this image uses the Scoreboard mod as a reference, the structure is the same as in the PreviewCosmetics mod, as well as the vast majority of mods
+       - Your operating system may misidentify the `<Mod Name>.mod` file as a Movie Clip even though it's a text file. It doesn't matter what your OS thinks it is, as long as the .mod extension is present. If it's not, ensure that you have enabled viewing file extensions in your file explorer.
     3. In order for the mod to load, you must type the folder name (in this case `PreviewCosmetics`) into the `mod_load_order.txt` file located inside the `mods` folder
     4. Remember to save the file
     5. Before you panic, check out the GIF below. Fortunately, it's not that difficult. ![](https://i.imgur.com/Zpf8OSh.gif)
@@ -29,5 +29,5 @@
         * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
     * A guide for Game Pass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
 * Linux users can follow the guide as is, except for step 3. Here are the alternative methods:
-    * Using the [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). Run this binary by executing `./tools/dtkit-patch --patch bundle` in the terminal, while the Darktide game folder is the current working directory.
-    * Run the Windows `dtkit-patch.exe` through compatibility tools, such as Proton. One way of doing this is through Steam. Add it to your library as a non-Steam game, then write `--toggle ../bundle` in the launch options, then launch it from your Steam library.
+    * Using [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). Run this binary by executing `./tools/dtkit-patch --patch bundle` in the terminal, while the Darktide game folder is the current working directory.
+    * Running the Windows `dtkit-patch.exe` through compatibility tools, such as Proton. One way of doing this is through Steam. Add it to your library as a non-Steam game, then write `--toggle ../bundle` in the launch options, then launch it from your Steam library.
