@@ -12,13 +12,11 @@ A DMF mod is initially comprised of three files:
 - `<mod name>/scripts/mods/<mod name>/<mod name>_data.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_localization.lua`
 
-Then, the addresses for these files are included in this file: `<mod name>/<mod name>.mod`
-
-The crucial part is having those four files. Differences in directory address structure can be handled by writing the new addresses in the `.mod` file, but it is recommended to adhere to the above, typical structure to ensure compatibility.
+Then, this file notes their locations: `<mod name>/<mod name>.mod`
 
 ### `<mod name>.lua`
 
-This is the main script of your mods. Most of your logic will live here (or you'll load other files from here). See [Hooks](https://dmf-docs.darkti.de/#/hooks)
+This is the main script of your mods. Most of your logic will live here (or you'll load other files from here). See [Hooks](https://dmf-docs.darkti.de/#/hooks).
 
 ### `<mod name>_data.lua`
 
@@ -27,6 +25,12 @@ This file contains your mod data, which are settings users can change in the Mod
 ### `<mod name>_localization.lua`
 
 This file returns a table of localizations for use in your mod. See [Localization](https://dmf-docs.darkti.de/#/localization).
+
+### `<mod name>.mod`
+
+This file contains the file addresses of the previous three files.
+
+The crucial part is having those files. Differences in directory address structure can be handled by writing the new addresses in the `.mod` file, but it is recommended to adhere to the above, typical structure for compatibility with other mods and the base game's scripts.
 
 ## Useful resources
 
