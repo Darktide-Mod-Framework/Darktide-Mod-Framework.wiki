@@ -55,16 +55,25 @@ The path to this folder depends on your Windows username. For example, if your W
 C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\
 ```
 
-Microsoft Store users can find it at: `%AppData%\Fatshark\MicrosoftStore\Darktide\`.
+Microsoft Store users can find it at: 
 
-Linux users, who run Darktide through Steam using Proton compatibility, can find it at: `<Steam Library Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/`.
+```
+%AppData%\Fatshark\MicrosoftStore\Darktide\
+```
+
+Linux users, who run Darktide through Steam using Proton compatibility, can find it at: 
+
+```
+<Steam Library Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/
+```
 
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer.
 
-You can quickly access this location by 
-1. Opening Windows File Explorer
-2. Selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>)
-3. Pasting `%AppData%\Fatshark\Darktide` then pressing <kbd>Enter</kbd>
+### Quickly Accessing this location
+
+1. Open Windows File Explorer
+2. Select the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>)
+3. Paste `%AppData%\Fatshark\Darktide` then press <kbd>Enter</kbd>
 
 Alternatively, you can open the Windows Run dialogue (shortcut: <kbd>Windows</kbd> + <kbd>R</kbd>), then paste: `%AppData%\Fatshark\Darktide`, and press <kbd>Enter</kbd>.
 
