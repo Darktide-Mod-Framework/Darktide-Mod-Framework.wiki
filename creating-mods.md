@@ -7,12 +7,11 @@
 
 ## The Structure of a Mod
 
-A DMF mod is initially comprised of three files:
+A DMF mod is initially comprised of three `.lua` files, and then there's a `.mod` file for file organization:
 - `<mod name>/scripts/mods/<mod name>/<mod name>.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_data.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_localization.lua`
-
-Then, this file notes their locations: `<mod name>/<mod name>.mod`
+- `<mod name>/<mod name>.mod`
 
 ### `<mod name>.lua`
 
@@ -30,7 +29,7 @@ This file returns a table of localizations for use in your mod. See [Localizatio
 
 This file contains the file addresses of the previous three files.
 
-The crucial part is having those files. Differences in directory address structure can be handled by writing the new addresses in the `.mod` file, but it is recommended to adhere to the above, typical structure for compatibility with other mods and the base game's scripts.
+The crucial part is having those three files. Differences in directory address structure can be handled by writing the new addresses in the `.mod` file, but it is recommended to adhere to the above, typical structure for compatibility with other mods and the base game's scripts. This file itself, however, must adhere to the `<mod name>/<mod name>.mod` file location.
 
 ## Useful resources
 
