@@ -3,7 +3,7 @@
 1. Download the latest Darktide Mod Builder release: https://github.com/Darktide-Mod-Framework/Darktide-Mod-Builder/releases
 1. Run `path/to/dmb.exe create <mod name>` in the mods folder. This generates a mod folder with the same name.
 1. Add the new mod name to your `mod_load_order.txt` file.
-1. Reload mods or restart the game. Mods can be reloaded in-game by pressing `Ctrl + Shift + R` if Developer Mode is enabled. Enable it in the Darktide Mod Framework options.
+1. Reload mods or restart the game. Mods can be reloaded in-game by pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> if Developer Mode is enabled. Enable it in the Darktide Mod Framework options.
 
 ## The Structure of a Mod
 
@@ -11,6 +11,10 @@ A DMF mod is initially comprised of three files:
 - `<mod name>/scripts/mods/<mod name>/<mod name>.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_data.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_localization.lua`
+
+Then, the addresses for these files are included in this file: `<mod name>/<mod name>.mod`
+
+The crucial part is having those four files. Differences in directory address structure can be handled by writing the new addresses in the `.mod` file, but it is recommended to adhere to the above, typical structure to ensure compatibility.
 
 ### `<mod name>.lua`
 
