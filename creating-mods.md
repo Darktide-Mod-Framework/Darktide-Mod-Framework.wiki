@@ -22,7 +22,7 @@ This is the main script of your mods. Most of your logic will live here (or you'
 
 ### `<mod name>_data.lua`
 
-This file contains your mod data. See [Mod Data](https://dmf-docs.darkti.de/#/mod-data) and [Widgets (mod options)](https://dmf-docs.darkti.de/#/widgets).
+This file contains your mod data, which are settings users can change in the Mod Options menu. See [Mod Data](https://dmf-docs.darkti.de/#/mod-data) and [Widgets (mod options)](https://dmf-docs.darkti.de/#/widgets).
 
 ### `<mod name>_localization.lua`
 
