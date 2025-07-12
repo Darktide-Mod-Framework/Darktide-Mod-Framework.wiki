@@ -23,8 +23,11 @@
 
 ## Additional notes
 * If the steps above fail, check that your anti-virus does not have the files quarantined or blocked
-* Microsoft Store players might find the game files in a folder similar to one of the following:
-    * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
-    * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
-* A guide for Gamepass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
-* Linux users can follow the guide as is, except for step 3. There are a few alternative methods for this, one of which is using the [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). Run this binary by executing `./tools/dtkit-patch --patch bundle` through the terminal while the Darktide game folder is the current working directory.
+* Notes for Microsoft Store or Xbox Game Pass players
+    * The game files may be found in a folder similar to one of the following:
+        * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
+        * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
+    * A guide for Game Pass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
+* Linux users can follow the guide as is, except for step 3. Here are the alternative methods:
+    * Using the [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). Run this binary by executing `./tools/dtkit-patch --patch bundle` in the terminal, while the Darktide game folder is the current working directory.
+    * Run the Windows `dtkit-patch.exe` through compatibility tools, such as Proton. One way of doing this is through Steam. Add it to your library as a non-Steam game, then write `--toggle ../bundle` in the launch options, then launch it from your Steam library.
