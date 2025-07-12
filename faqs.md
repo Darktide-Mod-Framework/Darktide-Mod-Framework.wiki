@@ -47,13 +47,15 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 
 ----
 ## What is and where is the AppData folder?
-The AppData folder is where Windows stores application settings. For Darktide, this folder contains game/mod settings and logs.
+The AppData folder is where Windows stores application settings. For Darktide, this folder contains game/mod settings, console logs, and more.
 
 The path to this folder depends on your Windows username. For example, if your Windows username is `Hadron` it would be located at:
 
 ```
 C:\Users\Hadron\AppData\Roaming\Fatshark\Darktide\
 ```
+
+which is equivalent to `%AppData%\Fatshark\Darktide`.
 
 Microsoft Store users can find it at: 
 
@@ -67,7 +69,7 @@ Linux users, who run Darktide through Steam using Proton compatibility, can find
 <Steam Library Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/
 ```
 
-Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer.
+Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer until you enable "Hidden items" in the File Explorer options.
 
 ### Quickly Accessing this location
 
