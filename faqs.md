@@ -66,7 +66,7 @@ Microsoft Store users can find it at:
 Linux users, who run Darktide through Steam using Proton compatibility, can find it at: 
 
 ```
-<Steam Library Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/
+<Steam_Library_Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/
 ```
 
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer until you enable "Hidden items" in the File Explorer options.
