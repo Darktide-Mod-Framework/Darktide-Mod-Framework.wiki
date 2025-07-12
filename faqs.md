@@ -5,15 +5,36 @@ After every update, the game needs to be patched to load mods again. Rerun `togg
 
 ----
 ## I think a mod is crashing me! How do I find out which one is to blame?
-1. Open the log of the crash with a text editor (Notepad will do). [See below for how.](#where-can-I-find-the-game-logs)
-1. Search for `scripts/mods/`. You should get one or more matches like this near the end of the file:
+1. Read the contents of the Crash Reporter window that appears after Darktide crashes
+    1. See if it contains a line that looks like:
    ```
    scripts/mods/FailLevelCommand/FailLevelCommand.lua:16: [...]
    ```
-1. Take note of the third component (`FailLevelCommand`) as it is the internal name of a mod related to the crash.
-1. Try disabling those mods and see if the issue persists.
+    2. Take note of the third component (`FailLevelCommand`) as it is the internal name of a mod related to the crash
+    3. Try disabling that mod and see if the issue persists
+    4. If it persists or you could not find the line in Step 1.a, either continue to Step 2 or skip to the bottom of this section to ask for help
+2. Open the console log of the crash with a text editor 
+    - Notepad is a text editor, for example
+    - [See below for how to find this file](#where-can-I-find-the-game-logs)
+3. Search for `<<Lua Stack>>`. You should see a section near the bottom like:
+   ```
+   <<Lua Stack>> [1] [...] scripts/mods/FailLevelCommand/FailLevelCommand.lua:16: [...]
+     [2] [...] scripts/mods/MaybeAnotherCommand/MaybeAnotherCommand.lua:203: [...]
+     [...]
+   <</Lua Stack>>
+   ```
+    - This section is usually under a line starting with `<<Script Error>>` or `<<Lua Error>>`, which contains the error in the Crash Reporter window
+    - This is the Lua Stack, which lists things that were happening right before the crash
+         - Usually these are from mods, and you can find the internal name with the same method used in Step 1.ii
+         - It also contains functions from the original game, which you can ignore in most cases
+    - Generally, one of these mods is the culprit, and it's typically the latest one (the mod at `[1]`, which in this case is `FailLevelCommand`)
+4. Disable the mod from the top of that list and see if the issue persists
+    1. If it persists, disable the other mods in the stack (`MaybeAnotherCommand`) and check again
+    2. If it still persists, ask for help
 
-If there are no matches, then either the problem is more deeply rooted or another thing confused the game. In that case, report your issue in the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8).
+If you have reached this point, then either the problem is more deeply rooted or another thing confused the game. In that case, report your issue in the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8). Send the relevant console log in the #mod-bugs channel. 
+
+It helps if you include details on what you've tried to fix the crash and what was happening in-game when the crash occurred (opening a specific menu, using an ability, etc.).
 
 ----
 ## How do I report mod errors?
