@@ -48,5 +48,6 @@ Some notable modders have graciously uploaded the source code of their mods:
 - [deluxghost's Darktide Mods](https://github.com/deluxghost/darktide-mods)
 - [Zombine's Darktide Mods](https://github.com/zombine04/darktide-mods)
 - [Seventeen's Darktide Mods](https://github.com/ronvoluted/darktide-mods)
+- [Backup158's Unremarkable Darktide Mods](https://github.com/stars/Backup158/lists/darktide-mods)
 
-Contibute to the community by sharing your open source mods here.
+Contribute to the community by sharing your open source mods here.
