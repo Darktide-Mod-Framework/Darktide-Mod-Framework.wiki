@@ -13,13 +13,15 @@ A DMF mod is initially comprised of three `.lua` files, and then there's a `.mod
 - `<mod name>/scripts/mods/<mod name>/<mod name>_localization.lua`
 - `<mod name>/<mod name>.mod`
 
+At a minimum, every Darktide mod will have these four files.
+
 ### `<mod name>.lua`
 
 This is the main script of your mods. Most of your logic will live here (or you'll load other files from here). See [Hooks](https://dmf-docs.darkti.de/#/hooks).
 
 ### `<mod name>_data.lua`
 
-This file contains your mod data, which are settings users can change in the Mod Options menu. See [Mod Data](https://dmf-docs.darkti.de/#/mod-data) and [Widgets (mod options)](https://dmf-docs.darkti.de/#/widgets).
+This file contains your mod data and widgets. Widgets are settings users can change through the Mod Options menu. See [Mod Data](https://dmf-docs.darkti.de/#/mod-data) and [Widgets (mod options)](https://dmf-docs.darkti.de/#/widgets).
 
 ### `<mod name>_localization.lua`
 
