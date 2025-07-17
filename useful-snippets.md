@@ -28,6 +28,47 @@ end
 ```
 This lets you view the game in other languages without needing to change your system language 
 
+## Hooking Input Actions
+In Darktide, all of your inputs are sent to the server as actions, and the server then processes what's supposed to happen before sending the result to the clients. As a consequence, you have to affect the actions the game receives in order to perform actions for the player.
+
+All input actions are handled by `InputService.get(...)`, which points to either `InputService._get(...)` or `InputService._get_simulate(...)` depending on whether or not the service is simulating an action. Unless you have a good reason not to, you should probably hook both with the same function, like so:
+```lua
+local input_action_hook = function(func, self, action_name)
+	local value = func(self, action_name) -- get original value
+	-- do other logic here
+	return value -- return original value for vanilla behavior
+end
+mod:hook(CLASS.InputService, "_get", input_action_hook)
+mod:hook(CLASS.InputService, "_get_simulate", input_action_hook)
+```
+`InputService.get(...)` is called once per frame per action; essentially, the game is continually "asking" for the input value of every `action_name`. As such, the hook can be used to detect and/or manipulate inputs. In this snippet, the hook detects when a user presses the jump action and then changes it so that the game never receives that jump input:
+```lua
+local input_action_hook = function(func, self, action_name)
+	local value = func(self, action_name)
+	if value and action_name == "jump" then
+		mod:echo("you just tried to jump but I won't let you")
+		return false
+	end
+	return value
+end
+```
+The type of the returned value depends on the `action_name`. Here's a snippet taken from ChatBlock by raindish that suppresses all inputs:
+```lua
+local input_action_hook = function(func, self, action_name)
+	local value = func(self, action_name)
+	local value_type = type(value)
+
+	if value_type == "boolean" then
+		return false
+	elseif value_type == "number" then
+		return 0
+	elseif value_type == "userdata" then
+		return Vector3(0, 0, 0)
+	end
+	return value
+end
+```
+
 # Other Snippets
 ## Draw a Hitbox for the Trapper's Net
 Basic hook onto the Trapper/"netgunner"'s visual effect that displays a wireframe sphere displaying the player netting scan radius, using a [LineObject](https://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_obj_stingray_LineObject_html).
