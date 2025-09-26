@@ -196,8 +196,7 @@ end
 ```
 
 # Master items modifications and loading listener
-In case you want to modify the master items in the game as soon as they are loaded.
-There is a listener one can subscribe to for a callback.
+In case you want to modify the master items in the game as soon as they are loaded there is a listener one can subscribe to for a callback.
 ```lua
 local MasterItems = mod:original_require("scripts/backend/master_items")
 
