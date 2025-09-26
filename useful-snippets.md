@@ -144,7 +144,8 @@ A view element is essentially a collection of widgets and associated logic that 
 
 
 # Custom table merge with vararg parameter
-`table.merge_recursive_n = function (dest, ...)
+```lua
+table.merge_recursive_n = function (dest, ...)
     local dest = dest or {}
     local num_args = select('#', ...)
     local arg = {...}
@@ -164,4 +165,5 @@ A view element is essentially a collection of widgets and associated logic that 
         end
     end
     return dest
-end`
+end
+```
