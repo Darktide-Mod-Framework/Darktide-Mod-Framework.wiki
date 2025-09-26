@@ -194,3 +194,17 @@ quaternion.from_vector = function(vector)
     return quaternion.from_euler_angles_xyz(vector[1], vector[2], vector[3])
 end
 ```
+
+# Master items modifications and loading listener
+In case you want to modify the master items in the game as soon as they are loaded.
+There is a listener one can subscribe to for a callback.
+```lua
+local MasterItems = mod:original_require("scripts/backend/master_items")
+
+if not mod.master_item_listener then
+    mod.master_item_listener = MasterItems.add_listener(function()
+        mod:echo("master items loaded")
+        -- do stuff
+    end)
+end
+```
