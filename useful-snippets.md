@@ -183,3 +183,14 @@ With this:
 ```lua
 magazine = table.merge_recursive_n(nil, magazine_autopistol, magazine_autogun_double, magazine_autopistol_double, magazine_autogun)
 ```
+
+# Easier quaternion <> vector transformation
+```lua
+quaternion.to_vector = function(quaternion)
+    local x, y, z = quaternion.to_euler_angles_xyz(quaternion)
+    return vector3(x, y, z)
+end
+quaternion.from_vector = function(vector)
+    return quaternion.from_euler_angles_xyz(vector[1], vector[2], vector[3])
+end
+```
