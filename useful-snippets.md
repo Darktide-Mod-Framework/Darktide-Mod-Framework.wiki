@@ -144,6 +144,7 @@ A view element is essentially a collection of widgets and associated logic that 
 
 
 # Custom table merge with vararg parameter
+This is a custom version of table.merge_recursive that is defined in the games source code.
 ```lua
 table.merge_recursive_n = function (dest, ...)
     local dest = dest or {}
@@ -166,4 +167,19 @@ table.merge_recursive_n = function (dest, ...)
     end
     return dest
 end
+```
+It can replace constructs like these:
+```lua
+magazine = table_merge_recursive(
+    table_merge_recursive(
+        table_merge_recursive(
+            magazine_autopistol,
+            magazine_autogun_double
+        ),
+    magazine_autopistol_double),
+magazine_autogun)
+```
+With this:
+```lua
+magazine = table_merge_recursive_n(nil, magazine_autopistol, magazine_autogun_double, magazine_autopistol_double, magazine_autogun)
 ```
