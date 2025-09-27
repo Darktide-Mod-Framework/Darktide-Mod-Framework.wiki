@@ -105,3 +105,23 @@ This file also contains options for the game's settings which are accessed throu
 
 ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/639617e2-a90b-450a-9b55-6abcf9a2dffc)
  
+----
+## My game keeps lagging with a message that says "Mods reloaded."
+This is because you are pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> while "Developer Mode" is enabled in the mod options for DMF. There are two ways of dealing with this.
+
+### Disabling Developer Mode
+This is the simplest way, but may not work because certain mods require this setting to be enabled. One such mod is [DarktideLocalServer](https://www.nexusmods.com/warhammer40kdarktide/mods/211).
+1. Open the pause menu (pressing <kbd>Esc</kbd>)
+2. Select "Mod Options"
+3. Select "Darktide Mod Framework" in the list on the left
+4. Set "Developer Mode" to "Disabled"
+
+### Changing the DML keybind combination
+You can manually edit Darktide Mod Loader to change the keybind used to reload mods.
+1. Open `<Darktide_game_folder>/mods/base/mod_manager.lua` using any text editor, such as Notepad
+2. Find the line `local BUTTON_INDEX_R = Keyboard.button_index("r")`
+3. Change the `"r"` to another key, such as `"p"` to change the combination to <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>
+You can change the other keys and amount of keys needed, but this FAQ will not cover that.
+
+Since this is an edit to DML, these changes will be lost whenever you install a new version of DML.
+Note that this s
