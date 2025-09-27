@@ -128,4 +128,4 @@ You can change the other keys and amount of keys needed, but this FAQ will not c
 
 Since this is an edit to DML, these changes will be lost whenever you install a new version of DML.
 
-For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com/warhammer40kdarktide/mods/246)), keep in mind that patch overwrites this file in DML.
+For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com/warhammer40kdarktide/mods/246)), keep in mind that it overwrites this file in DML.
