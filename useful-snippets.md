@@ -207,3 +207,22 @@ if not mod.master_item_listener then
     end)
 end
 ```
+
+# Small extension for the localization manager to check if a particular key is localized.
+```lua
+local managers = Managers
+
+mod:hook_require("scripts/managers/localization/localization_manager", function(instance)
+    instance.has_localization = function(self, key)
+        local raw_str = self:_lookup(key)
+        if not raw_str then
+            return false
+        end
+        return true
+    end
+end)
+
+HasLocalization = function(key)
+    return managers.localization:has_localization(key)
+end
+```
