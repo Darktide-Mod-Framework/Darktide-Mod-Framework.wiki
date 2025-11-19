@@ -129,3 +129,24 @@ You can change the other keys and amount of keys needed, but this FAQ will not c
 Since this is an edit to DML, these changes will be lost whenever you install a new version of DML.
 
 For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com/warhammer40kdarktide/mods/246)), keep in mind that it overwrites this file in DML.
+
+----
+
+### My Vortex is having issues linking to my mods
+<sup>(credit Ashax)</sup>
+
+Firstly, check whether the file type of toggle_darktide_mods.bat in the Game Folder is Windows Batch File and not .symlink.
+
+If it is Windows Batch File, try to reinstall Darktide Mod Loader and probably all your other mods too - See step 4 onwards below.
+
+If it is .symlink, it's likely Vortex Symlink Deployment setting issue with Darktide mods. 
+I believe Darktide mods (at least DML) doesn't like Symlink Deployment, use Hardlink Deployment instead.
+To fix:
+1. In Vortex, go to the Settings menu and open the Mods tab.
+2. Set the path for the mod staging folder to an empty folder in thesame Drive as where Darktide is installed (e.g. if Darktide is installed in E: drive, the mod staging folder has to be in the E: drive too).
+3. Change deployment method to Hardlink Deployment.
+4. In Vortex, go to the Mods menu (which lists the game's mods; not to be confused with the Mods tab in the Settings Menu)
+5. Select all (Ctrl+A) mods or Block select (Shift+Click) only the mods you use.
+6. Click Reinstall at the bottom.
+
+P.S. if Vortex has the mod archives, it shouldn't ask you to redownload them
