@@ -132,7 +132,7 @@ For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com
 
 ----
 
-### My Vortex is having issues linking to my mods
+## My Vortex is having issues linking to my mods
 <sup>(credit Ashax)</sup>
 
 Firstly, check whether the file type of toggle_darktide_mods.bat in the Game Folder is Windows Batch File and not .symlink.
