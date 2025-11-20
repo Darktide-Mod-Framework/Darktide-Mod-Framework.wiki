@@ -227,16 +227,14 @@ HasLocalization = function(key)
 end
 ```
 ----
-# How the game handles textures
-<sup>From ItsAlxl</sup>
+# Loading packages
 
+The game bundles its assets into packages that are loaded/unloaded as needed, but the load/unload process is not automatic; you have to specify that you want a package loaded if you want to use its contents. For example, if your mod tries to use a texture when the corresponding package is not loaded, the texture is instead rendered as a solid white rectangle. You just need to figure out which package(s) contain the textures you're using and load them.
 
-The game bundles its assets into packages that are loaded/unloaded as needed, but the load/unload process is not automatic; you have to specify that you want a package loaded if you want to use its contents (eg images for the UI). Most likely, you have some other mod installed that is loading the relevant package(s), and the users with the issue do not. You just need to figure out which package(s) contain the icons you're using and load them.
+The [views list within the game's source code](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/ui/views/views.lua) indicates which packages are loaded by which views, which can help you figure out which package you need. For example, if you're using the loadout icons, those are in `packages/ui/views/inventory_background_view/inventory_background_view`
 
-The [views list](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/ui/views/views.lua) indicates which packages are loaded by which views, which can help you figure out which package you need.
+In most cases, it should be fine to simply load all needed packages straight away with `Managers.package:load("path/to/package", mod.name, nil, true)` and not bother with unloading them. The game will not actually re-load a package that is already loaded, so multiple mods loading the same package at the same time is not an issue. You should probably ensure your mod loads all the packages it needs by testing it with no other mods installed - if one of the other mods you have installed is loading the relevant package, you may not realize that your mod isn't loading that package itself.
 
-For example if you're just using the loadout icons, those are in `packages/ui/views/inventory_background_view/inventory_background_view`
+Although unloading the package when your mod isn't using it could benefit performance, it's also likely to be more hassle than it's worth. For example, if your mod uses a package during missions that the base game uses in the hub, then there will almost never be a time when the package is unloaded, so there's no practical benefit in adding unload functionality to your mod.
 
-Typically, I'll just figure out which packages I need and load them all straight away with `Managers.package:load("path/to/package", mod.name, nil, true)` and I don't bother with unloading them
-
-Here's the function if you want to dive deeper into it: [source](https://github.com/Aussiemon/Darktide-Source-Code/blob/6a065543d8cce32f5a32430068ecac49501f498f/scripts/foundation/managers/package/package_manager.lua#L93)
+Here's the `Managers.package:load` function if you want to dive deeper into it: [source](https://github.com/Aussiemon/Darktide-Source-Code/blob/6a065543d8cce32f5a32430068ecac49501f498f/scripts/foundation/managers/package/package_manager.lua#L93)
