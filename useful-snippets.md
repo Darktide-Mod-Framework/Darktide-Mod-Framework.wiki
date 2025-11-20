@@ -235,6 +235,8 @@ The game bundles its assets into packages that are loaded/unloaded as needed, bu
 
 The [views list](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/ui/views/views.lua) indicates which packages are loaded by which views, which can help you figure out which package you need.
 
+For example if you're just using the loadout icons, those are in `packages/ui/views/inventory_background_view/inventory_background_view`
+
 Typically, I'll just figure out which packages I need and load them all straight away with `Managers.package:load("path/to/package", mod.name, nil, true)` and I don't bother with unloading them
 
 Here's the function if you want to dive deeper into it: [source](https://github.com/Aussiemon/Darktide-Source-Code/blob/6a065543d8cce32f5a32430068ecac49501f498f/scripts/foundation/managers/package/package_manager.lua#L93)
