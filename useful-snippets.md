@@ -226,3 +226,13 @@ HasLocalization = function(key)
     return managers.localization:has_localization(key)
 end
 ```
+----
+# How the game handles textures
+
+The game bundles its assets into packages that are loaded/unloaded as needed, but the load/unload process is not automatic; you have to specify that you want a package loaded if you want to use its contents (eg images for the UI). Most likely, you have some other mod installed that is loading the relevant package(s), and the users with the issue do not. You just need to figure out which package(s) contain the icons you're using and load them.
+
+The [views list](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/ui/views/views.lua) indicates which packages are loaded by which views, which can help you figure out which package you need.
+
+Typically, I'll just figure out which packages I need and load them all straight away with `Managers.package:load("path/to/package", mod.name, nil, true)` and I don't bother with unloading them
+
+Here's the function if you want to dive deeper into it: [source](https://github.com/Aussiemon/Darktide-Source-Code/blob/6a065543d8cce32f5a32430068ecac49501f498f/scripts/foundation/managers/package/package_manager.lua#L93)
