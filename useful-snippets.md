@@ -228,6 +228,8 @@ end
 ```
 ----
 # How the game handles textures
+<sup>From ItsAlxl</sup>
+
 
 The game bundles its assets into packages that are loaded/unloaded as needed, but the load/unload process is not automatic; you have to specify that you want a package loaded if you want to use its contents (eg images for the UI). Most likely, you have some other mod installed that is loading the relevant package(s), and the users with the issue do not. You just need to figure out which package(s) contain the icons you're using and load them.
 
