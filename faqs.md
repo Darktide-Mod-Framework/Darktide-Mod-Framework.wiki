@@ -38,12 +38,12 @@ It helps if you include details on what you've tried to fix the crash and what w
 
 ----
 ## How do I report mod errors?
-The error you see after a crash usually isn't enough to determine the cause. Thankfully, the game writes a detailed log of what went wrong.
+The error you see after a crash usually isn't enough to determine the cause. Thankfully, the game writes a detailed log of what went wrong, even when there is no crash report popup.
 
 1. Open the location of the game logs in the File Explorer. [See below for how.](#where-can-I-find-the-game-logs)
-1. Order the files by _Date modified_. You should find one that closely matches with the time of the crash.
-1. Upload it somewhere (e.g. directly on Discord, [pastebin.com](https://pastebin.com), Dropbox, Google Drive, etc).
-1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8), or the "Bugs" tab on the mod's Nexus page.
+1. Order the files by _Date modified_. You should find one that closely matches with the time of the crash, which is typically the most recently modified file.
+1. Upload the game log somewhere (e.g. directly through Discord, [pastebin.com](https://pastebin.com), Dropbox, Google Drive, etc).
+1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8) in the *#mod-bugs* channel, or the "Bugs" tab on the mod's Nexus page.
 
 ----
 ## What is and where is the AppData folder?
