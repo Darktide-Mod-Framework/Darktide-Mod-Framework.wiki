@@ -93,9 +93,9 @@ The log's name will begin with `console-yyyy-mm-dd-hh.mm.ss-xxxxxxxxxx.log`, whe
 ## Where are mod settings stored?
 Mod settings are stored within the `user_settings.config` file inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\user_settings.config`. [See above for help locating the AppData folder.](#what-is-and-where-is-the-appdata-folder)
 
-Search the file for `mods_settings` or the name of the mod you're looking for.
+Search the file for `mods_settings` or the name of the mod you're looking for. Be careful when editing this file; errors will **reset the entire file to defaults!**
 
-This file also contains options for the game's settings which are accessed through the Options menu, and this occasionally leads to users losing their mod settings when the file is wiped because the game resets its settings (typically during major patches). Because of this, common practice is to create a backup of this file every once in a while to preserve your mod settings.
+This file also contains options for the game's settings which are accessed through the Options menu, and this occasionally leads to users losing their mod settings whenever the file is wiped because of the game resetting its settings (typically during some major game updates). Because of this, common practice is to create a backup of this file every once in a while to preserve your mod settings.
 
 ----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
