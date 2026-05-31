@@ -135,7 +135,9 @@ For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com
 ## My Vortex is having issues linking to my mods
 <sup>(credit Ashax)</sup>
 
-Firstly, check whether the file type of `toggle_darktide_mods.bat` in the Game Folder is `Windows Batch File` and not `.symlink`.
+First, make sure that your Vortex has the latest version of the [Darktide Vortex Extension](https://www.nexusmods.com/site/mods/684). Older versions are known to have issues with DML, and Vortex does not update the extension until you prompt it to.
+
+If there are still issues, check whether the file type of `toggle_darktide_mods.bat` in the Game Folder is `Windows Batch File` and not `.symlink`.
 
 If it is `Windows Batch File`, try to reinstall `Darktide Mod Loader` and probably all your other mods too - See step 4 onwards below.
 
