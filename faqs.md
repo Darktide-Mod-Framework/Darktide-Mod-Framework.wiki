@@ -141,14 +141,13 @@ If there are still issues, check whether the file type of `toggle_darktide_mods.
 
 If it is `Windows Batch File`, try to reinstall `Darktide Mod Loader` and probably all your other mods too - See step 4 onwards below.
 
-If it is `.symlink`, it's likely Vortex **Symlink Deployment** setting issue with Darktide mods. 
-I believe Darktide mods (at least DML) doesn't like **Symlink Deployment**, use **Hardlink Deployment** instead.
+If it is `.symlink`, it's likely Vortex's **Symlink Deployment** setting having issue with Darktide mods. Particularly, Darktide Mod Loader tends to have issues with **Symlink Deployment**; use **Hardlink Deployment** instead.
 To fix:
 1. In **Vortex**, go to the **Settings menu** and open the _Mods_ tab.
-2. Set the path for the mod staging folder to an **empty folder** in the **same Drive** as where **Darktide** is installed (e.g. if Darktide is installed in E: drive, the _mod staging folder_ has to be in the E: drive too).
-3. Change deployment method to Hardlink Deployment.
+2. Set the path for the mod staging folder to an *empty folder* in the *same Drive* as where **Darktide** is installed (e.g. if Darktide is installed in E: drive, the _mod staging folder_ has to be in the E: drive too).
+3. Change deployment method to **Hardlink Deployment**.
 4. In Vortex, go to the **Mods menu** (which lists the game's mods; not to be confused with the _Mods_ tab in the _Settings Menu_)
-5. Select all (Ctrl+A) mods or Block select (Shift+Click) only the mods you use.
+5. Select all (<kbd>Ctrl</kbd> + <kbd>A</kbd>) mods or Block select (<kbd>Shift</kbd> + <kbd>Click</kbd>) only the mods you use.
 6. Click _Reinstall_ at the bottom.
 
 P.S. if Vortex has the mod archives, it shouldn't ask you to redownload them
