@@ -7,19 +7,19 @@
     - If it fails and you have already made sure that it's installed in the correct location, the alternative patcher can be used by going to the `tools` folder then running the `dtkit-patch.exe` executable file
 4. Download the Darktide Mod Framework (DMF) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/8
 5. Open the `Darktide Mod Framework-x-xx-x-xx.zip` archive and extract all of its files into the `mods` folder in your game folder ![](https://i.imgur.com/fKh2B5j.gif)
-6. Now you need to install the mods. It's not quite as automatic as the other steps.
-7. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
-    1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the `PreviewCosmetics` folder into the same `mods` folder as you put `dmf`
-    2. Make sure that the folder structure looks like the image below, with no subfolders between the `scripts` folder and the `<Mod Name>.mod` file (where \<Mod Name\> is the folder name, see the blue boxes in the mentioned image)
+6. Now you need to install the mods. It's not quite as automatic as the other steps. For each mod, you need to extract its folder into the `mods` folder and write its name into the `mod_load_order.txt` file.
+    1. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
+    2. Open `PreviewCosmetics-xx-x-x-x.zip` and move the `PreviewCosmetics` folder into the same `mods` folder as you put `dmf`
+    3. Make sure that the folder structure looks like the image below, with no subfolders between the `scripts` folder and the `<Mod Name>.mod` file (where \<Mod Name\> is the folder name, see the blue boxes in the mentioned image)
 ![modFolderStructure](https://github.com/user-attachments/assets/05f339f8-4f38-48a2-8cd0-522bb1e2e5ef)
        - Though this image uses the Scoreboard mod as a reference, the structure is the same as in the PreviewCosmetics mod, as well as the vast majority of mods
        - Your operating system may misidentify the `<Mod Name>.mod` file as a Movie Clip even though it's a text file. It doesn't matter what your OS thinks it is, as long as the .mod extension is present. If it's not, ensure that you have enabled viewing file extensions in your file explorer.
-    3. In order for the mod to load, you must type the folder name (in this case `PreviewCosmetics`) into the `mod_load_order.txt` file located inside the `mods` folder
-    4. Remember to save the file
-    5. Before you panic, check out the GIF below. Fortunately, it's not that difficult. ![](https://i.imgur.com/Zpf8OSh.gif)
-8. So every time you download a mod, drop it into the `mods` folder, and then type the folder name, exactly as it is, into the `mod_load_order.txt` file.
-9. Here's another GIF, with a few other mods: ![](https://i.imgur.com/ykawFMG.gif)
-10. Done! Check the new "Mod Options" inside Darktide, in the [ESC] menu. 
+    4. In order for the mod to load, you must type the folder name (in this case `PreviewCosmetics`) into the `mod_load_order.txt` file located inside the `mods` folder
+    5. Save the file
+    6. Before you panic, check out the GIF below. Fortunately, it's not that difficult. ![](https://i.imgur.com/Zpf8OSh.gif)
+    7. In summary, **every time you download a mod, drop it into the `mods` folder, and then type the folder name, exactly as it is, into the `mod_load_order.txt` file.**
+    8. Here's another GIF, with a few other mods: ![](https://i.imgur.com/ykawFMG.gif)
+7. Done! Check the new "Mod Options" inside Darktide, in the [ESC] menu. 
 
 ## Additional notes
 * If the steps above fail, check that your anti-virus does not have the files quarantined or blocked
