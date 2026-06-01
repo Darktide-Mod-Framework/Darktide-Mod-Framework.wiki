@@ -31,8 +31,7 @@
 ### Linux Installation
 Linux users can follow the guide as is, except for step 3. The `toggle_darktide_mods.bat` and `dtkit-patch.exe` patch will not work as-is on Linux, as they are specifically made to run on Windows. Here are some alternative methods:
 * Using [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). This repository is where the Windows `dtkit-patch.exe` file, which is included in the Darktide Mod Loader, originates from.
-    1. Download the `
-dtkit-patch-<version>-x86_64-unknown-linux-musl.tar.gz` archive and extract its contents into the Darktide game folder
+    1. Download the `dtkit-patch-<version>-x86_64-unknown-linux-musl.tar.gz` archive and extract its contents into the Darktide game folder
     2. Make sure the file can be executed
         - Some file explorers allow you to right click the file --> select "Properties" --> select "Permissions" --> check the box for "Allow executing file as program"
         - Others may require use of the `chmod` command
