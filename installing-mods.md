@@ -21,6 +21,8 @@
     8. Here's another GIF, with a few other mods: ![](https://i.imgur.com/ykawFMG.gif)
 7. Done! Check the new "Mod Options" inside Darktide, in the [ESC] menu. 
 
+![The bottom section of the buttons available in the Darktide pause menu, with a red box around the Mod Options button](https://i.imgur.com/bfAxzNo.png)
+
 ## Additional notes
 * If the steps above fail, check that your anti-virus does not have the files quarantined or blocked
 * Notes for Microsoft Store or Xbox Game Pass players
