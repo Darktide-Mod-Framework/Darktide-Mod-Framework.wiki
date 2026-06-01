@@ -6,7 +6,7 @@
     - There is no confirmation, other than a command prompt window that quickly opens and closes
     - If it fails and you have already made sure that it's installed in the correct location, the alternative patcher can be used by going to the `tools` folder then running the `dtkit-patch.exe` executable file
 4. Download the Darktide Mod Framework (DMF) from NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/8
-5. Open the `Darktide Mod Framework-x-xx-x-xx.zip` file and extract all the files into it the `mods` folder in your game folder ![](https://i.imgur.com/fKh2B5j.gif)
+5. Open the `Darktide Mod Framework-x-xx-x-xx.zip` archive and extract all of its files into the `mods` folder in your game folder ![](https://i.imgur.com/fKh2B5j.gif)
 6. Now you need to install the mods. It's not quite as automatic as the other steps.
 7. For example, download the PreviewCosmetics mod on NexusMods: https://www.nexusmods.com/warhammer40kdarktide/mods/12
     1. Open `PreviewCosmetics-xx-x-x-x.zip` and move the `PreviewCosmetics` folder into the same `mods` folder as you put `dmf`
