@@ -28,6 +28,23 @@
         * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
         * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
     * A guide for Game Pass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
-* Linux users can follow the guide as is, except for step 3. Here are the alternative methods:
-    * Using [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). Run this binary by executing `./tools/dtkit-patch --patch bundle` in the terminal, while the Darktide game folder is the current working directory.
-    * Running the Windows `dtkit-patch.exe` through compatibility tools, such as Proton. One way of doing this is through Steam. Add it to your library as a non-Steam game, then write `--toggle ../bundle` in the launch options, then launch it from your Steam library.
+### Linux Installation
+Linux users can follow the guide as is, except for step 3. The `toggle_darktide_mods.bat` and `dtkit-patch.exe` patch will not work as-is on Linux, as they are specifically made to run on Windows. Here are some alternative methods:
+* Using [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). This repository is where the Windows `dtkit-patch.exe` file, which is included in the Darktide Mod Loader, originates from.
+    1. Download the `
+dtkit-patch-<version>-x86_64-unknown-linux-musl.tar.gz` archive and extract its contents into the Darktide game folder
+    2. Make sure the file can be executed
+        - Some file explorers allow you to right click the file --> select "Properties" --> select "Permissions" --> check the box for "Allow executing file as program"
+        - Others may require use of the `chmod` command
+    3. Open the terminal
+    4. Set the Darktide game folder as the current working directory, by using the `cd` command
+        - E.g. `cd "/mnt/data/SteamLibrary/steamapps/common/Warhammer 40,000 DARKTIDE"`
+        - Exact location may vary
+        - Ensure you have the destination address wrapped in quotes, if it contains spaces
+    5. Run `./tools/dtkit-patch --patch bundle`
+* Running the Windows `dtkit-patch.exe` through compatibility tools, such as Proton. One way of doing this is through Steam: 
+    1. Add it to your library as a non-Steam game
+    2. Right click it and go to "Properties..."
+    3. Write `--toggle ../bundle` in the launch options
+    4. Launch `dtkit-patch.exe` from your Steam library
+This list is not comprehensive. There are multiple ways of toggling Darktide mods on Linux, but these are the most known to work reliably.
