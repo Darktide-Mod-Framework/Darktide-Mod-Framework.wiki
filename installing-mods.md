@@ -43,6 +43,8 @@ Linux users can follow the guide as is, except for step 3. The `toggle_darktide_
         - Exact location may vary
         - Ensure you have the destination address wrapped in quotes, if it contains spaces
     5. Run `./tools/dtkit-patch --patch bundle`
+
+![A file explorer open to the Darktide game folder, with a terminal window on top showing the cd and dtkit-patch commands](https://i.imgur.com/ErKMIcr.png)
 * Running the Windows `dtkit-patch.exe` through compatibility tools, such as Proton. One way of doing this is through Steam: 
     1. Add it to your library as a non-Steam game
     2. Right click it and go to "Properties..."
