@@ -210,6 +210,29 @@ Widget that allows user to set number value within certain range via widget's sl
 
 
 <!--========================================================================-->
+### Text Input
++ Setting type: _[text_input]_
+
+Widget that allows user to enter text, triggering a simulated keybind when the text box loses focus.
+
+```lua
+{
+  setting_id      = "setting_id",
+  type            = "text_input",
+  default_value   = { "" }, -- required, must be a table that contains a string
+  keybind_trigger = "pressed",
+  keybind_type    = "function_call",
+  function_name   = "whatever",   -- required
+}
+```
+
+**Options**
+
++ `function_call` Calls function, specified as mod.`function_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call.
++ `function_name` _[string]_ Mod's function name to be called (`keybind_type` is `"function_call"`).
+
+
+<!--========================================================================-->
 ## Example
 
 ```lua
