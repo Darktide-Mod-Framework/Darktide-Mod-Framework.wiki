@@ -142,7 +142,7 @@ Widget that allows to have 2 and more options to be picked from.
 
 Allow the user to bind keys to actions.
 
-!> **Do not ship a mod with pre-binded keybinds unless it's absolutely necessary.** You should let users define their own keybinds.
+!> **Do not ship a mod with pre-binded keybinds unless it's absolutely necessary.** You should let users define their own keybinds. Set the `default_value` to be an empty table.
 
 !> **There are no checks for duplicated keybinds.**
 
