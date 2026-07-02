@@ -137,6 +137,16 @@ For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com
 
 First, make sure that your Vortex has the latest version of the [Darktide Vortex Extension](https://www.nexusmods.com/site/mods/684). Older versions are known to have issues with DML, and Vortex does not update the extension until you prompt it to.
 
+With that updated, there are options for the next step.
+
+### Running the "Patch Mods" tool in Vortex
+The simplest solution is to use the built-in "Patch Mods" button in Vortex, instead of clicking the batch file directly.
+
+1. Go to the "Tools" page in Vortex
+
+2. Click "Patch Mods"
+
+### Switching to Hardlink Deployment
 If there are still issues, check whether the file type of `toggle_darktide_mods.bat` in the Game Folder is `Windows Batch File` and not `.symlink`.
 
 If it is `Windows Batch File`, try to reinstall `Darktide Mod Loader` and probably all your other mods too - See step 4 onwards below.
