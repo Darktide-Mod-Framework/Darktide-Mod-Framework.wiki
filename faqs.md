@@ -161,3 +161,14 @@ To fix:
 6. Click _Reinstall_ at the bottom.
 
 P.S. if Vortex has the mod archives, it shouldn't ask you to redownload them
+
+----
+## Do all mods need updates after the game receives a patch?
+No, game updates do not break every single mod as a whole. Updates only break mods when the specific code changes are relevant to some function of that mod (or one of that mod's dependencies) in a way that breaks compatibility. This means:
+1. If a mod hasn't been updated for years, it's possible that it can still be completely functional
+2. When game update changes code related to a mod's function, the mod does not *always* break
+3. When a dependency breaks, mods which rely on it do not *always* break
+
+Point #3 is particularly relevant for DML and DMF. When either of those break, no mods will work until DML/DMF are updated; however, once DML/DMF is updated, the rest of the mods will be fine (besides the individual issues from mods which of themselves have broken, unrelated to the issues from DML/DMF).
+
+If all your mods are disabled after an update, see [the first FAQ](#the-game-updated-and-mods-stopped-working-are-they-broken).
