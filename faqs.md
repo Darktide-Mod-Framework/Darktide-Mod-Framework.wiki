@@ -140,19 +140,23 @@ First, make sure that your Vortex has the latest version of the [Darktide Vortex
 With that updated, there are options for the next step.
 
 ### Running the "Patch Mods" tool in Vortex
-The simplest solution is to use the built-in "Patch Mods" button in Vortex, instead of clicking the batch file directly.
+The simplest solution is to use the built-in "Patch Mods" button in Vortex, instead of clicking the batch file through the file explorer. This button is represented by the Darktide logo, and it's near the top of the left-hand sidebar in Vortex.
 
-1. Go to the "Tools" page in Vortex
+Click this button:
 
-2. Click "Patch Mods"
+![Vortex with an arrow pointing to the toggle mods button in the sidebar](https://i.imgur.com/Q2jBxTs.png)
 
-### Switching to Hardlink Deployment
-If there are still issues, check whether the file type of `toggle_darktide_mods.bat` in the Game Folder is `Windows Batch File` and not `.symlink`.
+This will toggle mods for Darktide (enabled/disabled).
 
-If it is `Windows Batch File`, try to reinstall `Darktide Mod Loader` and probably all your other mods too - See step 4 onwards below.
+Alternatively, scroll further down the _Dashboard_ page in Vortex. There will be a _Tools_ section, where you can click "Patch Mods" for the same effect.
 
-If it is `.symlink`, it's likely Vortex's **Symlink Deployment** setting having issue with Darktide mods. Particularly, Darktide Mod Loader tends to have issues with **Symlink Deployment**; use **Hardlink Deployment** instead.
-To fix:
+### Using Hardlink Deployment
+If there are still issues, check whether the file type of `toggle_darktide_mods.bat` in the Game Folder is `Windows Batch File` or `.symlink`.
+
+If it is `Windows Batch File`, try to reinstall `Darktide Mod Loader` with Vortex (and probably all your other mods too). See step 4 onwards below.
+
+If it is `.symlink`, it's likely Vortex's **Symlink Deployment** setting having issue Darktide Mod Loader. Specifically, the `toggle_darktide_mods.bat` has an issue when ran as a symlink from another folder; use **Hardlink Deployment** instead.
+To do so:
 1. In **Vortex**, go to the **Settings menu** and open the _Mods_ tab.
 2. Set the path for the mod staging folder to an *empty folder* in the *same Drive* as where **Darktide** is installed (e.g. if Darktide is installed in E: drive, the _mod staging folder_ has to be in the E: drive too).
 3. Change deployment method to **Hardlink Deployment**.
