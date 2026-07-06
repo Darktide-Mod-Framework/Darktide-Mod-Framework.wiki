@@ -25,11 +25,13 @@
 
 ## Additional notes
 * If the steps above fail, check that your anti-virus does not have the files quarantined or blocked
-* Notes for Microsoft Store or Xbox Game Pass players
-    * The game files may be found in a folder similar to one of the following:
-        * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
-        * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
-    * A guide for Game Pass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
+
+### Microsoft Store or Xbox Game Pass
+* The game files may be found in a folder similar to one of the following:
+    * ![image](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework/assets/2107/f85365ad-9210-4a14-bda2-2d76f0e2c584)
+    * `C:\XboxGames\Warhammer 40,000 - Darktide\content`
+* A guide for Game Pass can be found [in this Reddit post](https://www.reddit.com/r/DarkTide/comments/13pxt0v/how_to_mod_in_gamepass/)
+
 ### Linux Installation
 Linux users can follow the guide as is, except for step 3. The `toggle_darktide_mods.bat` and `dtkit-patch.exe` patch will not work as-is on Linux, as they are specifically made to run on Windows. Here are some alternative methods:
 * Using [manshanko's precompiled Linux binary](https://github.com/manshanko/dtkit-patch/releases/latest). This repository is where the Windows `dtkit-patch.exe` file, which is included in DML, originates from.
