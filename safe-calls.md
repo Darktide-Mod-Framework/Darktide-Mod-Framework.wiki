@@ -24,7 +24,7 @@ Executes a function in a protected context, displays error in the chat and logs 
 
 
 <!--========================================================================-->
-### `DMFMod:dofile`
+### `DMFMod:io_dofile`
 Safely executes a file.
 
 The first argument to the executed file chunk will be the file path.
