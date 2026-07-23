@@ -31,7 +31,7 @@ The first argument to the executed file chunk will be the file path.
 
 **Parameters**
 
-+ `file_path` _[string]_ Path to the file, without the `.lua` extension.
++ `file_path` _[string]_ Path to the file, without the `.lua` extension. This path is relative from the main "mods" folder. For example, a mod named NewMod may give this file path: "NewMod/scripts/mods/NewMod/NewModHudElement"
 
 **Returns**
 
