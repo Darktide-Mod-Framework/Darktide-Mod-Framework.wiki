@@ -40,6 +40,10 @@ The crucial part is having those three files. Differences in directory address s
 - [Lua Reference Manual](https://www.lua.org/manual/5.1/manual.html)
 - [How to decompile the source (Windows/Linux)](https://backup158.github.io/Darktide_Decompiling)
 
+## Useful developer tools
+
+- [Darktide CLI](https://www.nexusmods.com/warhammer40kdarktide/mods/1016): A CLI program to execute Lua code in the current game session and capture realtime logs
+
 ### Open Source Mods
 
 Some notable modders have graciously uploaded the source code of their mods:
