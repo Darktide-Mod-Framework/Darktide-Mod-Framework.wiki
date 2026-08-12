@@ -38,6 +38,7 @@ The crucial part is having those three files. Differences in directory address s
 - [Darktide Source Code](https://github.com/Aussiemon/Darktide-Source-Code)
 - [Darktide Mod Framework](https://github.com/Darktide-Mod-Framework/Darktide-Mod-Framework)
 - [Lua Reference Manual](https://www.lua.org/manual/5.1/manual.html)
+- [How to decompile the source (Windows/Linux)](https://backup158.github.io/Darktide_Decompiling)
 
 ### Open Source Mods
 
