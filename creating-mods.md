@@ -3,7 +3,7 @@
 1. Download the latest Darktide Mod Builder release: https://github.com/Darktide-Mod-Framework/Darktide-Mod-Builder/releases
 1. Run `path/to/dmb.exe create <mod name>` in the mods folder. This generates a mod folder with the same name.
 1. Add the new mod name to your `mod_load_order.txt` file.
-1. Reload mods or restart the game. Mods can be reloaded in-game by pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> if Developer Mode is enabled. Enable it in the Darktide Mod Framework options.
+1. Reload mods or restart the game. If Developer Mode is enabled, mods can be reloaded in-game with the **Reload Mods** keybind. It defaults to <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> and can be changed in the Darktide Mod Framework options.
 
 ## The Structure of a Mod
 
@@ -12,6 +12,7 @@ A DMF mod is initially comprised of three `.lua` files, and then there's a `.mod
 - `<mod name>/scripts/mods/<mod name>/<mod name>_data.lua`
 - `<mod name>/scripts/mods/<mod name>/<mod name>_localization.lua`
 - `<mod name>/<mod name>.mod`
+- `<mod name>/info.json` (optional metadata file)
 
 At a minimum, every Darktide mod will have these four files.
 
@@ -29,9 +30,54 @@ This file returns a table of localizations for use in your mod. See [Localizatio
 
 ### `<mod name>.mod`
 
-This file contains the file addresses of the previous three files.
+This file contains the file addresses of the previous three files. For example:
+
+```lua
+return {
+  run = function()
+    fassert(rawget(_G, "new_mod"), "`my_mod` encountered an error loading the Darktide Mod Framework.")
+
+    new_mod("my_mod", {
+      mod_script       = "my_mod/scripts/mods/my_mod/my_mod",
+      mod_data         = "my_mod/scripts/mods/my_mod/my_mod_data",
+      mod_localization = "my_mod/scripts/mods/my_mod/my_mod_localization",
+    })
+  end,
+  packages = {
+    -- "packages/path/to/package",
+  },
+}
+```
 
 The crucial part is having those three files. Differences in directory address structure can be handled by writing the new addresses in the `.mod` file, but it is recommended to adhere to the above, typical structure for compatibility with other mods and the base game's scripts. This file itself, however, must adhere to the `<mod name>/<mod name>.mod` file location.
+
+Package resources listed in the optional `packages` array are loaded when the mod is initialized and released when the mod is unloaded. Package paths omit the `.package` extension.
+
+### `info.json` (optional)
+
+A mod can provide a loose metadata object in `info.json`, next to its `.mod` file. No metadata field is required, and tools other than DMF may define and consume additional fields.
+
+```json
+{
+  "name": "My Mod",
+  "description": "Description",
+  "version": "1.0.0",
+  "author": "Author Name",
+  "homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/<mod_id>",
+  "source": "https://github.com/<username>/<repository>",
+  "funding": {
+    "kofi": "https://ko-fi.com/<username>",
+    "patreon": "https://www.patreon.com/<username>"
+  },
+  "localization": {
+    "zh-cn": {
+      "name": "我的模组"
+    }
+  }
+}
+```
+
+DMF currently uses the `version` and `author` values in the Mod Options header and startup log. The displayed mod name and description still come from `mod_data`. See [Metadata](mod-data.md#metadata) for details.
 
 ## Useful resources
 
