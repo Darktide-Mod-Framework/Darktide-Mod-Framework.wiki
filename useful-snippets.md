@@ -229,11 +229,13 @@ end
 ----
 # Loading packages
 
-The game bundles its assets into packages that are loaded/unloaded as needed, but the load/unload process is not automatic; you have to specify that you want a package loaded if you want to use its contents. For example, if your mod tries to use a texture when the corresponding package is not loaded, the texture is instead rendered as a solid white rectangle. You just need to figure out which package(s) contain the textures you're using and load them.
+The game bundles its assets into packages that must be loaded before their resources can be used. For example, if your mod tries to use a texture when the corresponding package is not loaded, the texture is instead rendered as a solid white rectangle. You need to figure out which package(s) contain the textures you're using and load them.
+
+Packages can be listed in the optional [`packages` array in the mod's `.mod` file](creating-mods.md). DMF loads declared packages when the mod is initialized and releases them when the mod is unloaded.
 
 The [views list within the game's source code](https://github.com/Aussiemon/Darktide-Source-Code/blob/master/scripts/ui/views/views.lua) indicates which packages are loaded by which views, which can help you figure out which package you need. For example, if you're using the loadout icons, those are in `packages/ui/views/inventory_background_view/inventory_background_view`
 
-In most cases, it should be fine to simply load all needed packages straight away with `Managers.package:load("path/to/package", mod.name, nil, true)` and not bother with unloading them. The game will not actually re-load a package that is already loaded, so multiple mods loading the same package at the same time is not an issue. You should probably ensure your mod loads all the packages it needs by testing it with no other mods installed - if one of the other mods you have installed is loading the relevant package, you may not realize that your mod isn't loading that package itself.
+Declaration and manual loading are independent; a mod can use either or both. In most cases, it should be fine to simply load all needed packages straight away with `Managers.package:load("path/to/package", mod.name, nil, true)` and not bother with unloading them. The game will not actually re-load a package that is already loaded, so multiple mods loading the same package at the same time is not an issue. You should probably ensure your mod loads all the packages it needs by testing it with no other mods installed - if one of the other mods you have installed is loading the relevant package, you may not realize that your mod isn't loading that package itself.
 
 Although unloading the package when your mod isn't using it could benefit performance, it's also likely to be more hassle than it's worth. For example, if your mod uses a package during missions that the base game uses in the hub, then there will almost never be a time when the package is unloaded, so there's no practical benefit in adding unload functionality to your mod.
 
