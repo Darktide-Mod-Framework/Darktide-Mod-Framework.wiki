@@ -4,7 +4,7 @@ DMF provides logging facilities for mods.
 
 All functions receive a variable number of arguments optionally formatting its variable number of arguments following the same rules as the `printf` family of standard C functions.
 See [string.format](https://www.lua.org/manual/5.1/manual.html#pdf-string.format) in the standard Lua libraries for more information on how the formatting works.
-Whether the message is written to the log file, chat, none or both is controlled in the DMF options menu.
+Whether the message is written to the log file, chat, none or both is controlled in the DMF options menu. When the developer console is open, messages that are written to the log file can also be mirrored to it by enabling **Output Logs to Developer Console** under **Developer Mode**.
 
 Here's a quick summary of all the log levels:
 
