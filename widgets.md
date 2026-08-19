@@ -278,6 +278,34 @@ Allow the user to type in a freeform string.
 
 
 <!--========================================================================-->
+### Text Input
++ Setting type: _[string]_
+
+Widget that allows user to enter text, triggering a simulated keybind when the text box loses focus.
+
+!> **Deprecated.** The `text_input` widget has known implementation issues. It also lacks features and bug fixes available to [`text`](#text). It is retained only for compatibility with existing mods and may be removed without notice in a future release. New code should use `text`.
+
+```lua
+{
+  setting_id      = "setting_id",
+  type            = "text_input",
+  default_value   = { "" }, -- required, must be a table that contains a string
+  keybind_trigger = "pressed",
+  keybind_type    = "function_call",
+  function_name   = "whatever",   -- required
+}
+```
+
+**Options**
+
++ `function_call` Calls function, specified as mod.`function_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call.
+
+!> **Use `on_setting_changed` instead.** The `function_call` callback unnecessarily duplicates [`mod.on_setting_changed`](events.md#on_setting_changed) and should not be used. Move the callback logic to `mod.on_setting_changed` and filter by `setting_id`.
+
++ `function_name` _[string]_ Mod's function name to be called (`keybind_type` is `"function_call"`).
+
+
+<!--========================================================================-->
 ### Color
 + Setting type: _[table]_ (ARGB color)
 
