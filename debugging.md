@@ -3,6 +3,11 @@
 DMF provides some methods to assist with the debugging of mods.
 
 <!--========================================================================-->
+## Inspecting Mod Option IDs
+
+Enable **Developer Mode** and **Show Setting IDs** in the Darktide Mod Framework options to include each widget's `setting_id` in its tooltip.
+
+<!--========================================================================-->
 ## Functions
 
 <!--========================================================================-->
