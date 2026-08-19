@@ -66,6 +66,15 @@ Use [`mod:get(setting_id)`](settings.md#dmfmodset) inside the callback to get th
 
 
 <!--========================================================================-->
+### `on_settings_reset`
+Callback executed after the user confirms resetting all settings on the mod's current options page to their default values.
+
+The callback is executed once after the reset operation, including when every setting was already at its default value. Individual values changed by the reset still trigger [`on_setting_changed`](#on_setting_changed).
+
+This callback has no parameters.
+
+
+<!--========================================================================-->
 ### `on_enabled`
 Callback executed when the mod is enabled.
 
