@@ -8,6 +8,14 @@ Chat commands are instructions prefixed by `'/'` that the user can execute by ty
 
 
 <!--========================================================================-->
+## Autocomplete
+
+While entering a command name and keeping the caret at the end, press <kbd>Tab</kbd> or <kbd>Right Arrow</kbd> to autocomplete it. DMF first completes the common prefix shared by matching commands, then cycles through individual matches. After the first space, completion stops and the remaining text is treated as command arguments.
+
+<kbd>Tab</kbd> keeps its normal chat channel behavior when the message does not start with `/`.
+
+
+<!--========================================================================-->
 ## Functions
 
 <!--========================================================================-->
@@ -25,7 +33,7 @@ It is recommended that you [localize](localization.md) the command description.
 
 + `command_name` _[string]_ Command name, without the leading `/`.
   Should contain only alphanumeric characters and underscores.
-+ `command_description` _[string]_ Short command description. Can include newlines (`'\n'`), but some have reported that this can cause UI issues.
++ `command_description` _[string]_ Short command description. Can include newlines (`'\n'`).
 + `command_function` _[function]_ Command handler.
   + `...` _[string]_ Command arguments.
 
@@ -149,4 +157,4 @@ Running `/delayed 3 Blood for the emperor, skulls for the golden throne` will in
 { message = "Blood for the emperor, skulls for the golden throne", time = 13.002818 } -- if os.clock() is currently 10.002818
 ```
 
-`mod.update()` will be called every frame, checking whether each message's delayed time is equal to or greater than the current CPU clock time. If so, the message is sent and removed from the table. Note that the description passed to `mod:command()` should not be multi-line as this currently causes UI issues.
+`mod.update()` will be called every frame, checking whether each message's delayed time is equal to or greater than the current CPU clock time. If so, the message is sent and removed from the table.
