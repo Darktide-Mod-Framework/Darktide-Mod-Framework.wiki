@@ -69,6 +69,14 @@ A mod can provide a loose metadata object in `info.json`, next to its `.mod` fil
     "kofi": "https://ko-fi.com/<username>",
     "patreon": "https://www.patreon.com/<username>"
   },
+  "load_order": {
+    "requirements": [
+      ["<name_of_requirement_1_1>"],
+      ["<name_of_requirement_2_1>", "<name_of_requirement_2_2>"]
+    ],
+    "load_after": ["<name_of_requirement_1_1>", "<name_of_requirement_2_1>"],
+    "load_before": []
+  },
   "localization": {
     "zh-cn": {
       "name": "我的模组"
@@ -78,6 +86,15 @@ A mod can provide a loose metadata object in `info.json`, next to its `.mod` fil
 ```
 
 DMF currently uses the `version` and `author` values in the Mod Options header and startup log. The displayed mod name and description still come from `mod_data`. See [Metadata](mod-data.md#metadata) for details.
+
+The "load_order" section is purely for third party tools and not DMF. However, the convention will be described here for posterity:
+- "requirements": An array of arrays of strings. Each sub-array is a standalone list of requirements, listing the internal mod names, which we will refer to as a requirements group. To fulfill a requirements group, the load order must contain all mods listed in that requirements group. Requirements groups act as alternatives to each other; the mod will be able to function if load order fulfills at least one (but not necessarily all) requirement group(s). Here are some possible scenarios based on the example:
+  - "My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the first requirements group.
+  - "My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first requirements group.
+  - "My Mod" will NOT work if only "requirement_2_1" is installed, because it fulfills neither requirements groups.
+  - For a real-world example, this can be seen with mods that require (SimpleAudio) or (DarktideLocalServer and Audio).
+- "load_after": An array of strings. A list of mods which this mod will load after in the load order, if they present.
+- "load_before": An array of strings. A list of mods which this mod will load before in the load order, if they present.
 
 ## Useful resources
 
