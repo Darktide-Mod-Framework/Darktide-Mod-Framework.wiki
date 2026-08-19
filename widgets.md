@@ -7,11 +7,10 @@ Settings managed by a widget *must* have a valid value for the widget.
 
 Widgets are defined inside the `options` property of the `mod_data` table.
 + `widgets` - options widgets definition
-+ `collapsed_widgets` - list of `setting_id`s of widgets that should be collapsed by default (used only when mod is initialized for the first time).
 
-All widgets (except `group`) have the `setting_id` and `default_value` fields.
+All widgets have a `setting_id`. Widgets that store a setting also have a `default_value`; `group` and `button` do not.
 
-When the widgets are created, all widgets with an unset setting will be initialized to `default_value`.
+When widgets that store settings are created, every unset setting will be initialized to `default_value`.
 This happens _before_ the mod is loaded.
 
 <!--========================================================================-->
@@ -41,27 +40,27 @@ Then fill in the widget settings. All widgets will use the following data option
 ```lua
 {
   setting_id    = "setting_id",
-  type          = "group/checkbox/dropdown/keybind/numeric",
+  type          = "group/button/checkbox/dropdown/keybind/numeric/text/color",
   title         = "title_localization_id",
   tooltip       = "tooltip_localization_id",
-  default_value = --[[value]],  -- all except for 'group'
-  sub_widgets   = { --[[...]] } -- 'group', 'checkbox', 'dropdown'
+  default_value = --[[value]],  -- all except for 'group' and 'button'
+  sub_widgets   = { --[[...]] } -- 'group', 'checkbox', 'dropdown'; required for 'group'
 }
 ```
 
 **Options**
 
-+ `setting_id` _[string]_ Identifier for the setting that the currently selected value will be saved to. If `title` and `tooltip` are not specified, the localization_id values will come from `setting_id` and `setting_id .. "_description"`, respectively. 
++ `setting_id` _[string]_ Identifier for the widget and, for widgets that store values, the setting where the selected value is saved. If `title` and `tooltip` are not specified, the localization_id values will come from `setting_id` and `setting_id .. "_description"`, respectively.
 + `type` _[string]_ Determines how the user chooses values in the Mod Options menu. For example, `checkbox` allows the user to toggle between "On" and "Off".
 + `title` _[string]_ Optional. Localization id of the widget's title.
 + `tooltip` _[string]_ Optional. Localization id of the widget's tooltip. Tooltips appear when the user hovers over the widget.
 + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
-+ `default_value` _[boolean | number | string]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: widgets of type 'group' do not require `default_value`)
-+ `sub_widgets` _[table]_ Child widgets of current widget. ~~They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.~~
++ `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. Widgets of type `group` and `button` do not use `default_value`.
++ `sub_widgets` _[table?]_ Supported by `group`, `checkbox`, and `dropdown` widgets. A `group` must contain at least one child widget; the field is optional for `checkbox` and `dropdown`. A `checkbox` or `dropdown` can control which child widgets are visible, as described for each widget type below.
+
+In the Mod Options menu, eligible top-level widgets with `sub_widgets` automatically become tab navigation anchors when they contain at least one focusable descendant. Tabs affect navigation only and do not change the widget hierarchy.
 
 > Because `setting_id` is already used to localize the title and tooltip, it is advised to not specify `title` and `tooltip`; specifying these options only adds visual clutter. These options will be skipped in the following examples.
-
-!> **Hiding child widgets is not yet implemented in DMF. Any mentions of this on this page are holdovers from VMF. Contributions welcome!**
 
 <!--========================================================================-->
 ## Widget types
@@ -82,8 +81,39 @@ Widget that groups other widgets.
 
 There are no options because this widget type doesn't do anything with its setting. However, it still requires a `setting_id` for identification. Other widgets are grouped by being placed in the `sub_widgets` table, making them children of the group widget.
 
-~~Child widgets can be hidden only by widget collapsing.~~
+<!--========================================================================-->
+### Button
++ Setting type: _N/A_
 
+Displays a button that calls a mod function. Button widgets do not store a setting and do not use `default_value` or `require_restart`.
+
+```lua
+{
+  setting_id           = "run_action",
+  type                 = "button",
+  button_text          = "run_action_button_text",
+  button_trigger       = "pressed", -- optional
+  button_hold_duration = 1,         -- optional
+  function_name        = "run_action"
+}
+```
+
+```lua
+function mod.run_action()
+  -- Perform the action.
+end
+```
+
+**Options**
+
++ `button_text` _[string]_ Localization id of the text displayed inside the button. When localization is disabled, this is used as literal text.
++ `button_trigger` _[string?]_ Defines how the button is triggered. Defaults to `pressed`.
+  + `pressed` Calls the function when the button is pressed.
+  + `held` Calls the function after the button has been held for `button_hold_duration` seconds.
++ `button_hold_duration` _[number?]_ Positive hold duration in seconds for a `held` button. Defaults to `1`.
++ `function_name` _[string]_ Name of the mod function to call. The function receives no arguments.
+
+The required `setting_id` identifies and localizes the widget, but no value is saved under that id.
 
 <!--========================================================================-->
 ### Checkbox
@@ -102,7 +132,7 @@ Simple togglable widget with two states (on/off).
 
 **Options**
 
-~~Child widgets will be hidden when widget's setting is set to `false`.~~
+Child widgets will be hidden when widget's setting is set to `false`.
 
 
 <!--========================================================================-->
@@ -117,7 +147,13 @@ Widget that allows to have 2 and more options to be picked from.
   type          = "dropdown",
   default_value = --[[value]],
   options = {
-    {text = "option_one_localization_id",   value = --[[value]], show_widgets = { --[[...]] }},
+    {
+      text         = "option_one_localization_id",
+      value        = --[[value]],
+      show_widgets = { --[[...]] },
+      icon         = "content/ui/materials/example_icon", -- optional
+      icon_style   = { size = {32, 32} }                  -- optional
+    },
     {text = "option_two_localization_id",   value = --[[value]], show_widgets = { --[[...]] }},
     {text = "option_three_localization_id", value = --[[value]], show_widgets = { --[[...]] }},
     {text = "option_four_localization_id",  value = --[[value]], show_widgets = { --[[...]] }},
@@ -133,7 +169,11 @@ Widget that allows to have 2 and more options to be picked from.
   + `text` _[string]_ Option's localization_id.
   + `value` Widget's setting will be set to this value, when this option is picked.
   + `require_restart` _[boolean?]_ Optional. Whether the user should be forced to restart after changing the setting. It should only be used in cases where handling the change is otherwise impossible.
-  + `show_widgets` _[table?]_ Table with indices of sub_widgets that will become visible, when this option is picked. If not specified, all sub_widgets will be hidden.
+  + `show_widgets` _[table?]_ Table with indices of sub_widgets that will become visible when this option is picked. If no option defines `show_widgets`, all sub_widgets remain visible for every option. Once any option defines `show_widgets`, options without it or with an empty table hide all sub_widgets.
+  + `icon` _[string | userdata?]_ Optional texture resource displayed beside the option text and the selected value. Both game texture paths and loaded texture userdata are supported.
+  + `icon_style` _[table?]_ Optional overrides for the native icon style. Icons use a `32` by `32` slot by default. Common overrides include `size`, `color`, and `offset`; `offset` is applied relative to the default position.
+
+!> **Dropdown icons do not load their texture packages.** If an icon uses a texture from a package that is not already loaded, declare it in the [`.mod` file's `packages` array](creating-mods.md) or [load it manually](useful-snippets.md#loading-packages) before the icon is displayed.
 
 
 <!--========================================================================-->
@@ -198,7 +238,8 @@ Widget that allows user to set number value within certain range via widget's sl
   default_value   = 0,
   range           = {-100, 100},
   unit_text       = "unit_text_localization_id", -- optional
-  decimals_number = 2                            -- optional
+  decimals_number = 2,                           -- optional
+  step_size_value = 0.25                         -- optional
 }
 ```
 
@@ -206,30 +247,56 @@ Widget that allows user to set number value within certain range via widget's sl
 
 + `range` _[table]_ Defines minimum and maximum number's value. Must contain 2 elements of `number` type, such that `range[1] < range[2]`
 + `unit_text` _[string?]_ The `localization_id` of text which will be appended to the numeric value. It will be visible only in mod options and will not be appended to actual setting's value.
-+ `decimals_number` _[any]_ Allowed number of decimal digits for widget's setting's value.
++ `decimals_number` _[number]_ Allowed number of decimal digits for widget's setting's value. Must be a non-negative integer.
++ `step_size_value` _[number?]_ Defines the positive increment used by the slider. Steps are anchored to `range[1]`. If omitted, it defaults to `10 ^ -decimals_number`.
 
 
 <!--========================================================================-->
-### Text Input
-+ Setting type: _[text_input]_
+### Text
++ Setting type: _[string]_
 
-Widget that allows user to enter text, triggering a simulated keybind when the text box loses focus.
+Allow the user to type in a freeform string.
 
 ```lua
 {
   setting_id      = "setting_id",
-  type            = "text_input",
-  default_value   = { "" }, -- required, must be a table that contains a string
-  keybind_trigger = "pressed",
-  keybind_type    = "function_call",
-  function_name   = "whatever",   -- required
+  type            = "text",
+  default_value   = "Hello, World",
+  max_length      = 15,             -- optional
+  validate        = function(value) -- optional
+      return true                   -- optional
+  end                               -- optional
 }
 ```
 
 **Options**
 
-+ `function_call` Calls function, specified as mod.`function_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call.
-+ `function_name` _[string]_ Mod's function name to be called (`keybind_type` is `"function_call"`).
++ `max_length` _[number?]_ Defines the maximum number of characters allowed in the value.
++ `validate` _[function?]_ Defines a custom function which can restrict what values are considered valid for this setting. It takes a _[string]_ input and returns true if the input should be considered valid, or false/nil otherwise. If both `max_length` and `validate` are defined, then values will have to pass both checks.
++ `placeholder_text` _[string?]_ Defines the placeholder shown while the value is empty. It is localized when localization is enabled for the widget.
++ `show_length_limit` _[boolean?]_ Defines whether the current and maximum character counts are displayed when `max_length` is set. Defaults to `true`.
+
+
+<!--========================================================================-->
+### Color
++ Setting type: _[table]_ (ARGB color)
+
+Allow the user to select a color. The saved value is an array-like table containing four channel values in ARGB order.
+
+```lua
+{
+  setting_id    = "setting_id",
+  type          = "color",
+  default_value = {255, 255, 255, 255},
+  has_alpha     = false -- optional
+}
+```
+
+**Options**
+
++ `has_alpha` _[boolean?]_ Defines whether the widget exposes the alpha channel. Defaults to `false`. Editing a color without alpha through the widget sets its alpha value to `255`; merely loading or assigning the setting does not rewrite an existing alpha value.
+
+Each channel must be an integer from `0` to `255`. `default_value` and [`DMFMod:set`](settings.md#DMFModset) also accept a `Vector4` userdata, including values returned by game `Color` functions. Vector values are converted before storage, and [`DMFMod:get`](settings.md#DMFModget) always returns an array-like `{A, R, G, B}` table.
 
 
 <!--========================================================================-->
