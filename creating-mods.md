@@ -79,7 +79,12 @@ A mod can provide a loose metadata object in `info.json`, next to its `.mod` fil
   },
   "localization": {
     "zh-cn": {
-      "name": "我的模组"
+      "name": "我的模组",
+      "description": "描述"
+    },
+    "de": {
+      "name": "Mein Mod",
+      "description": "Beschreibung"
     }
   }
 }
