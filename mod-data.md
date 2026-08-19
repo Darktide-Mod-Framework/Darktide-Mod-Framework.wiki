@@ -38,6 +38,16 @@ When this setting is set to `true`, the mod is allowed to replace a hook by hook
 
 
 <!--========================================================================-->
+## Metadata
+
+Mods can provide arbitrary metadata in an optional [`info.json`](creating-mods.md#infojson-optional) file. Metadata is separate from `mod_data` and DMF's internal mod data.
+
+The optional `localization` object maps language ids to metadata overrides. DMF recursively merges the current language object over the base metadata: objects merge by key, while arrays and non-object values replace the base value. The `localization` object itself is not included in the resolved metadata.
+
+DMF currently reads the resolved `version` and `author` values for the Mod Options header and startup log. Other fields are available to mods through [`DMFMod:get_metadata`](#dmfmodget_metadata).
+
+
+<!--========================================================================-->
 ## Accessor functions
 Some methods are provided to get the mod data from other files.
 
@@ -84,19 +94,29 @@ Universal function for retrieving any internal mod data.
   + `"name"`,
   + [`"readable_name"`](#name),
   + [`"description"`](#description),
+  + `"load_order_id"`,
+  + `"load_order_name"`,
   + [`"is_togglable"`](#is_togglable),
   + `"is_enabled"`,
-  + [`"is_mutator"`](#is_mutator),
   + [`"options"`](#options),
-  + [`"mutator_config"`](#mutator_config),
-  + [`"allow_rehooking"`](#allow_rehooking),
-  + `"mod_handle"`,
-  + `"workshop_id"`,
-  + `"workshop_name"`.
+  + [`"allow_rehooking"`](#allow_rehooking).
 
 **Returns**
 
 Associated value.
+
+
+<!--========================================================================-->
+### `DMFMod:get_metadata`
+Retrieves a resolved entry from the mod's optional `info.json` metadata.
+
+**Parameters**
+
++ `key` _[string]_ Metadata entry name.
+
+**Returns**
+
+The current-language value associated with `key`, or `nil` when the entry does not exist.
 
 
 <!--========================================================================-->
