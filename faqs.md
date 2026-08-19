@@ -135,6 +135,8 @@ For users who use Auto Mod Loading and Ordering ([AML](https://www.nexusmods.com
 ## My Vortex is having issues linking to my mods
 <sup>(credit Ashax)</sup>
 
+When DML is installed through Vortex, the `toggle_darktide_mods.bat` can fail to run, when directly clicked on in the File Explorer (os error 2).
+
 First, make sure that your Vortex has the latest version of the [Darktide Vortex Extension](https://www.nexusmods.com/site/mods/684). Older versions are known to have issues with DML, and Vortex does not update the extension until you prompt it to.
 
 With that updated, there are options for the next step.
