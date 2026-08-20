@@ -99,6 +99,10 @@ This file also contains options for the game's settings which are accessed throu
 
 ----
 ## I've accidentally rebound my escape key to the mod menu key and now I can't access the mod menu
+With DMF version 26.08.19 or newer, a stored binding containing only <kbd>Esc</kbd> is automatically reset to <kbd>F4</kbd> when DMF loads. No manual repair is needed.
+
+For older DMF versions:
+
 1. Go to `%AppData%\Fatshark\Darktide\` ([see above for help locating this folder](#what-is-and-where-is-the-appdata-folder))
 2. Open the file named `user_settings.config`, using any text editor (such as Notepad)
 3. Find the pictured section, and set the assigned hotkey back to f4
@@ -107,7 +111,7 @@ This file also contains options for the game's settings which are accessed throu
  
 ----
 ## My game keeps lagging with a message that says "Mods reloaded."
-This is because you are pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> while "Developer Mode" is enabled in the mod options for DMF. There are two ways of dealing with this.
+This happens when the mod reload shortcut is triggered while "Developer Mode" is enabled in the DMF options. The default shortcut is <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>. There are two ways of dealing with this.
 
 ### Disabling Developer Mode
 This is the simplest way, but may not work because certain mods require this setting to be enabled. One such mod is [DarktideLocalServer](https://www.nexusmods.com/warhammer40kdarktide/mods/211).
@@ -116,8 +120,10 @@ This is the simplest way, but may not work because certain mods require this set
 3. Select "Darktide Mod Framework" in the list on the left
 4. Set "Developer Mode" to "Disabled"
 
-### Changing the DML keybind combination
-You can manually edit Darktide Mod Loader to change the keybind used to reload mods.
+### Changing the reload keybind
+With DMF version 26.08.19 or newer, change or clear the **Reload Mods** keybind under **Developer Mode** in the Darktide Mod Framework options.
+
+For older DMF versions, manually edit Darktide Mod Loader to change the keybind:
 1. Open `<Darktide_game_folder>/mods/base/mod_manager.lua` using any text editor, such as Notepad
 2. Find the line `local BUTTON_INDEX_R = Keyboard.button_index("r")`
 3. Change the `"r"` to another key 
