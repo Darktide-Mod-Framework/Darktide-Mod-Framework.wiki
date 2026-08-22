@@ -1,5 +1,5 @@
 # Expanded Metadata
-The `info.json` metadata object is an optional file that contains various details about the mod, intended to provide a standardized format for various tools to read. The main fields are used natively by DMF, but they are not required; these fields are described in the [Creating Mods page](https://dmf-docs.darkti.de/#/creating-mod#info-json-optional). This page details the expanded community convention for other fields which we've found useful.
+The `info.json` metadata object is an optional file that contains various details about the mod, intended to provide a standardized format for various tools to read. The main fields are used natively by DMF, but they are not required; these fields are described in the [Creating Mods page](https://dmf-docs.darkti.de/#/creating-mod#infojson-optional). This page details the expanded community convention for other fields which we've found useful.
 
 ```json
 {
