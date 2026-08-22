@@ -13,9 +13,11 @@ The `info.json` metadata object is an optional file that contains various detail
     "kofi": "https://ko-fi.com/<username>",
     "patreon": "https://www.patreon.com/<username>"
   },
-  "required": ["<requirement_1>"],
-  "self_after": ["<requirement_1>", "<some_other_mod>"],
-  "self_before": []
+  "load_order_rules": {
+    "required": ["<requirement_1>"],
+    "self_after": ["<requirement_1>", "<some_other_mod>"],
+    "self_before": []
+  },
   "localization": {
     "zh-cn": {
       "name": "我的模组",
@@ -58,12 +60,17 @@ A URL to the webpage where the mod's source code is hosted, if this is a differe
 
 Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to make it clear for the third party tools.
 
-### `required`
+### `load_order_rules`
++ Type: _[object]_
+
+Holds the rules pertaining to the mod load order, primarily for dependency and compatibility. 
+
+#### `required`
 + Type: _[array (string)]_
 
 A list of mods which must be included in the `mod_load_order.txt` in order for this mod to function. Use the internal names of the mod. I.e. Use the name of the folder and `.mod` file.
 
-### `alternative_required`
+#### `alternative_required`
 + Type: _[array (array (string))]_
 
 When there are interchangeable requirements, each value array contains a standalone list of required mods, which we'll call a requirements group. 
@@ -84,12 +91,12 @@ Say there is "My Mod" that includes:
 
 For a real-world example, this can be seen with mods that require (SimpleAudio) or (DarktideLocalServer and Audio).
 
-### `self_after`
+#### `self_after`
 + Type: _[array (string)]_
 
 A list of mods which this mod will load after in the load order, if they are present. Uses the internal mod name.
 
-### `self_before`
+#### `self_before`
 + Type: _[array (string)]_
 
 A list of mods which this mod will load before in the load order, if they are present. Uses the internal mod name.
