@@ -72,7 +72,7 @@ A list of mods which must be included in the `mod_load_order.txt` in order for t
 
 Convention is to include all mods where its absence would break some functionality, even when the rest of the mod can work without that specific function. In contrast, when a mod's presence changes functionality but its absence does NOT break things, that mod should instead be noted in the mod description instead. 
 
-For example, `healthbars` requires `animation_events` to track the amount of staggered enemies and `Alfs_DMF_Extensions` to have a cleaner view in the Mod Options. If `animation_events` is missing, it prevents the mod from functioning in terms of tracking data, so it goes into `required`. If `Alfs_DMF_Extensions` is missing, the Mod Options are still functional, so it would go into `mod_description` or the full description found in the `homepage`.
+For example, a mod `hadron_analysis` requires `varlet_combat_data` to track the amount of staggered enemies and `decorator_servitor` to have a cleaner view in the Mod Options. If `varlet_combat_data` is missing, it prevents the mod from functioning in terms of tracking data, so it goes into `required`. If `decorator_servitor` is missing, the Mod Options are still functional, so it would go into `mod_description` or the full description found in the `homepage`.
 
 #### `self_after`
 + Type: _[array (string)]_
