@@ -28,7 +28,35 @@ The `info.json` metadata object is an optional file that contains various detail
 }
 ```
 
-- "requirements": An array of arrays of strings. Each sub-array is a standalone list of requirements, listing the internal mod names, which we will refer to as a requirements group. To fulfill a requirements group, the load order must contain all mods listed in that requirements group. Requirements groups act as alternatives to each other; the mod will be able to function if load order fulfills at least one (but not necessarily all) requirement group(s). Here are some possible scenarios based on the example:
+<!--========================================================================-->
+## Fields
+
+<!--========================================================================-->
+### `name`
++ Type: _[string]_
+
+English display name for the mod. This is technically independent from the `mod_name` in `mod_localization.lua` but it's recommended to copy those values over. The intent is to allow tools to access this information without having to read a lua file.
+
+### `description`
++ Type: _[string]_
+
+Same as `name`, but for the `mod_description`.
+
+### `homepage`
++ Type: _[string]_
+
+A URL to the webpage where the mod is primarily hosted, including the full mod description and downloadable files.
+
+### `source`
++ Type: _[string]_
+
+A URL to the webpage where the mod's source code is hosted, if this is a different page from the `homepage`. This field is explicitly included to facilitate and encourage collaboration among mod authors, as opposed to hiding it under a generic `mirrors` field.
+
+### `required`
++ Type: _[array (string)]_
+
+
+array of arrays of strings. Each sub-array is a standalone list of requirements, listing the internal mod names, which we will refer to as a requirements group. To fulfill a requirements group, the load order must contain all mods listed in that requirements group. Requirements groups act as alternatives to each other; the mod will be able to function if load order fulfills at least one (but not necessarily all) requirement group(s). Here are some possible scenarios based on the example:
   - "My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the first requirements group.
   - "My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first requirements group.
   - "My Mod" will NOT work if only "requirement_2_1" is installed, because it fulfills neither requirements groups.
