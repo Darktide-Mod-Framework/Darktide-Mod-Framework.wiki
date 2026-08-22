@@ -73,12 +73,13 @@ Say there is "My Mod" that includes:
       ["<requirement_1_1>"],
       ["<requirement_2_1>", "<requirement_2_2>"]
     ],
-
 ```
-  - "My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the first requirements group.
-  - "My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first requirements group.
-  - "My Mod" will NOT work if only "requirement_2_1" is installed, because it fulfills neither requirements groups.
-  - For a real-world example, this can be seen with mods that require (SimpleAudio) or (DarktideLocalServer and Audio).
+
+"My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the first requirements group.  \
+"My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first requirements group.  \
+"My Mod" will NOT work if only "requirement_2_1" is installed, because it fulfills neither requirements groups.
+
+For a real-world example, this can be seen with mods that require (SimpleAudio) or (DarktideLocalServer and Audio).
 
 ### `self_after`
 + Type: _[array (string)]_
