@@ -88,4 +88,11 @@ A list of mods which this mod will load after in the load order, if they are pre
 ### `self_before`
 + Type: _[array (string)]_
 
- A list of mods which this mod will load before in the load order, if they are present. Uses the internal mod name.
+A list of mods which this mod will load before in the load order, if they are present. Uses the internal mod name.
+
+### `localization`
++ Type: _[object (object (string))]_
+
+This object contains the localizations for the other fields here. Each field in `localization` is the language id, and the associated value is an object containing the field names and what string replaces the default value.
+
+Which fields are localized is left to the localizer's discretion. Typically, the `name` and `description` are the only fields localized.
