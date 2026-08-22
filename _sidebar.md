@@ -6,6 +6,7 @@
   + [FAQs](faqs)
   + [Useful Snippets](useful-snippets)
   + [Fatshark's Lua Optimization Guide](Fatshark-%E2%80%90-Lua-Optimizing-Guide)
+  + [Expanded Metadata](expanded-metadata)
 
 + **DMF API reference**
 
