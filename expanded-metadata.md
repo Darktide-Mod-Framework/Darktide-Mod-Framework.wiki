@@ -63,20 +63,23 @@ Each `field: value` pair contains strings for the donation medium name and URL t
 
 A list of mods which must be included in the `mod_load_order.txt` in order for this mod to function. Use the internal names of the mod. I.e. Use the name of the folder and `.mod` file.
 
+### `alternative_required`
 + Type: _[array (array (string))]_
 
-In the rare case of having interchangeable requirements, sub-arrays can be used to categorize them, which we will refer to as a requirements group. Each requirements group is a standalone list of required mods, listing the internal mod names. To fulfill a requirements group, the load order must contain all mods listed in that requirements group. Requirements groups act as alternatives to each other; the mod will be able to function if load order fulfills at least one (but not necessarily all) requirement group(s). 
+When there are interchangeable requirements, each value array contains a standalone list of required mods, which we'll call a requirements group. 
+
+To fulfill a requirements group, the load order must contain all mods included in that requirements group. Requirements groups act as equivalent alternatives to each other; the mod will be able to function if load order fulfills at least one requirement group(s).
 
 Say there is "My Mod" that includes:
 ```json
-    "required": [
-      ["<requirement_1_1>"],
-      ["<requirement_2_1>", "<requirement_2_2>"]
+    "required": ["<requirement_1_1>"],
+    "alternative_required: [
+        ["<requirement_2_1>", "<requirement_2_2>"]
     ],
 ```
 
-"My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the first requirements group.  \
-"My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first requirements group.  \
+"My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the main requirements group.  \
+"My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first alternative requirements group.  \
 "My Mod" will NOT work if only "requirement_2_1" is installed, because it fulfills neither requirements groups.
 
 For a real-world example, this can be seen with mods that require (SimpleAudio) or (DarktideLocalServer and Audio).
