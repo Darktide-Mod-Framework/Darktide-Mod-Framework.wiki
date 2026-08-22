@@ -1,3 +1,4 @@
+# Expanded Metadata
 The `info.json` metadata object is an optional file that contains various details about the mod, intended to provide a standardized format for various tools to read. The main fields are used natively by DMF, but they are not required; these fields are described in the [Creating Mods page](https://dmf-docs.darkti.de/#/creating-mod#info-json-optional). This page details the expanded community convention for other fields which we've found useful.
 
 ```json
@@ -51,6 +52,11 @@ A URL to the webpage where the mod is primarily hosted, including the full mod d
 + Type: _[string]_
 
 A URL to the webpage where the mod's source code is hosted, if this is a different page from the `homepage`. This field is explicitly included to facilitate and encourage collaboration among mod authors, as opposed to hiding it under a generic `mirrors` field.
+
+### `funding`
++ Type: _[object (string)]_
+
+Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to make it clear for the third party tools.
 
 ### `required`
 + Type: _[array (string)]_
