@@ -70,26 +70,9 @@ Holds the rules pertaining to the mod load order, primarily for dependency and c
 
 A list of mods which must be included in the `mod_load_order.txt` in order for this mod to function. Use the internal names of the mod. I.e. Use the name of the folder and `.mod` file.
 
-#### `alternative_required`
-+ Type: _[array (array (string))]_
+Convention is to include all mods where its absence would break some functionality, even when the rest of the mod can work without that specific function. In contrast, when a mod's presence changes functionality but its absence does NOT break things, that mod should instead be noted in the mod description instead. 
 
-When there are interchangeable requirements, each value array contains a standalone list of required mods, which we'll call a requirements group. 
-
-To fulfill a requirements group, the load order must contain all mods included in that requirements group. Requirements groups act as equivalent alternatives to each other; the mod will be able to function if load order fulfills at least one requirement group(s).
-
-Say there is "My Mod" that includes:
-```json
-    "required": ["<requirement_1_1>"],
-    "alternative_required: [
-        ["<requirement_2_1>", "<requirement_2_2>"]
-    ],
-```
-
-"My Mod" will work if "requirement_1_1" is installed, even if "requirement_2_1" and "requirement_2_2" are not, because it fulfills the main requirements group.  \
-"My Mod" will work if "requirement_1_1" and "requirement_2_2" are installed, even if "requirement_2_1" is not, because it fulfills the first alternative requirements group.  \
-"My Mod" will NOT work if only "requirement_2_1" is installed, because it fulfills neither requirements groups.
-
-For a real-world example, this can be seen with mods that require (SimpleAudio) or (DarktideLocalServer and Audio).
+For example, `healthbars` requires `animation_events` to track the amount of staggered enemies and `Alfs_DMF_Extensions` to have a cleaner view in the Mod Options. If `animation_events` is missing, it prevents the mod from functioning in terms of tracking data, so it goes into `required`. If `Alfs_DMF_Extensions` is missing, the Mod Options are still functional, so it would go into `mod_description` or the full description found in the `homepage`.
 
 #### `self_after`
 + Type: _[array (string)]_
