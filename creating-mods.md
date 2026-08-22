@@ -64,7 +64,7 @@ A mod can provide a loose metadata object in `info.json`, next to its `.mod` fil
 }
 ```
 
-DMF currently uses the `version` and `author` values in the Mod Options header and startup log. In the Mod Options header, the displayed mod name and description still come from `mod_data`. See [Mod Metadata](mod-data.md#metadata) for details.
+DMF currently uses the `version` and `author` values in the Mod Options header and startup log. In the Mod Options header, the displayed mod name and description still come from `mod_data`. See [Mod Metadata](https://dmf-docs.darkti.de/#/mod-data#metadata) for details.
 
 While these are the only fields currently used by DMF, other fields can be added for use of third party tools, such as mod managers. For posterity, the community convention for other fields is described in the [Expanded Metadata page](https://dmf-docs.darkti.de/#/expanded-metadata).
 
