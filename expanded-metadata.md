@@ -13,7 +13,7 @@ The `info.json` metadata object is an optional file that contains various detail
     "kofi": "https://ko-fi.com/<username>",
     "patreon": "https://www.patreon.com/<username>"
   },
-  "load_order_rules": {
+  "dependencies": {
     "required": ["<requirement_1>"],
     "self_after": ["<requirement_1>", "<some_other_mod>"],
     "self_before": []
@@ -60,17 +60,17 @@ A URL to the webpage where the mod's source code is hosted, if this is a differe
 
 Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to make it clear for the third party tools.
 
-### `load_order_rules`
+### `dependencies`
 + Type: _[object]_
 
-Holds the rules pertaining to the mod load order, primarily for dependency and compatibility. 
+Holds rules that should be enforced in the mod load order, primarily for requirements and compatibility. 
 
 #### `required`
 + Type: _[array (string)]_
 
 A list of mods which must be included in the `mod_load_order.txt` in order for this mod to function. Use the internal names of the mod. I.e. Use the name of the folder and `.mod` file.
 
-Convention is to include all mods where its absence would break some functionality, even when the rest of the mod can work without that specific function. In contrast, when a mod's presence changes functionality but its absence does NOT break things, that mod should instead be noted in the mod description instead. 
+The convention is to include any mod that, if absent, would break some concrete functionality, even when the rest of the mod can work without that specific function. In contrast, when a mod's presence adds/changes functionality, but its absence does NOT break things, that mod should instead be noted in the mod description. 
 
 For example, a mod `hadron_analysis` requires `varlet_combat_data` to track the amount of staggered enemies and `decorator_servitor` to have a cleaner view in the Mod Options. If `varlet_combat_data` is missing, it prevents the mod from functioning in terms of tracking data, so it goes into `required`. If `decorator_servitor` is missing, the Mod Options are still functional, so it would go into `mod_description` or the full description found in the `homepage`.
 
