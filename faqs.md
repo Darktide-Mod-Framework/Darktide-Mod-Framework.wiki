@@ -46,16 +46,16 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 4. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8) in the *#mod-bugs* channel, or the "Bugs" tab on the mod's Nexus page.
 
 ----
-## Where can I find console logs?
+## Where can I find the game logs?
 Console log location is different per platform.
 
-**Steam (Windows):**\
+Steam (Windows):\
 `%AppData%/Fatshark/Darktide/console_logs/`
 
-**Xbox / Windows Store:**\
+Xbox / Windows Store:\
 `%AppData%/Fatshark/MicrosoftStore/Darktide/console_logs/`
 
-**Steam (Proton):**\
+Steam (Proton):\
 `<SteamLibrary>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/console_logs/`
 
 The logs are plain text files, so they can be opened with Notepad, easily uploaded, etc.
