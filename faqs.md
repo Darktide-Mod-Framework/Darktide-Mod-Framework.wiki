@@ -49,14 +49,20 @@ The error you see after a crash usually isn't enough to determine the cause. Tha
 ## Where can I find the game logs?
 Console log location is different per platform.
 
-Steam (Windows):\
-`%AppData%/Fatshark/Darktide/console_logs/`
+Steam (Windows):
+```
+%AppData%/Fatshark/Darktide/console_logs/
+```
 
-Xbox / Windows Store:\
-`%AppData%/Fatshark/MicrosoftStore/Darktide/console_logs/`
+Xbox / Windows Store:
+```
+%AppData%/Fatshark/MicrosoftStore/Darktide/console_logs/
+```
 
-Steam (Proton):\
-`<SteamLibrary>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/console_logs/`
+Steam (Proton):
+```
+<SteamLibrary>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/console_logs/
+```
 
 The logs are plain text files, so they can be opened with Notepad, easily uploaded, etc.
 
@@ -83,7 +89,7 @@ Microsoft Store users can find it at:
 Linux users, who run Darktide through Steam using Proton compatibility, can find it at: 
 
 ```
-<Steam_Library_Path>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/
+<SteamLibrary>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/
 ```
 
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer until you enable "Hidden items" in the File Explorer options.
