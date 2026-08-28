@@ -41,9 +41,26 @@ It helps if you include details on what you've tried to fix the crash and what w
 The error you see after a crash usually isn't enough to determine the cause. Thankfully, the game writes a detailed log of what went wrong, even when there is no crash report popup.
 
 1. Open the location of the game logs in the File Explorer. [See below for how.](#where-can-I-find-the-game-logs)
-1. Order the files by _Date modified_. You should find one that closely matches with the time of the crash, which is typically the most recently modified file.
-1. Upload the game log somewhere (e.g. directly through Discord, [pastebin.com](https://pastebin.com), Dropbox, Google Drive, etc).
-1. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8) in the *#mod-bugs* channel, or the "Bugs" tab on the mod's Nexus page.
+2. Order the files by _Date modified_. You should find one that closely matches with the time of the crash, which is typically the most recently modified file.
+3. Upload the game log somewhere (e.g. directly through Discord, [pastebin.com](https://pastebin.com), Dropbox, Google Drive, etc).
+4. Send the log to the mod author, the [Darktide Modders Discord](https://discord.gg/GFyCGNpJb8) in the *#mod-bugs* channel, or the "Bugs" tab on the mod's Nexus page.
+
+----
+## Where can I find console logs?
+Console log location is different per platform.
+
+**Steam (Windows):**\
+`%AppData%/Fatshark/Darktide/console_logs/`
+
+**Xbox / Windows Store:**\
+`%AppData%/Fatshark/MicrosoftStore/Darktide/console_logs/`
+
+**Steam (Proton):**\
+`<SteamLibrary>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/console_logs/`
+
+The logs are plain text files, so they can be opened with Notepad, easily uploaded, etc.
+
+Note that a game log is generated every time the game is launched. The log's name will begin with `console-yyyy-mm-dd-hh.mm.ss-xxxxxxx.log`, where `yyyy-mm-dd-hh.mm.ss` is the UTC time and date of when the log was created. The `xxxxxxx` after the time and date is the GUID of the session; if the session ended in a crash, the GUID displayed in the crash popup will match the GUID in the console log's name.
 
 ----
 ## What is and where is the AppData folder?
@@ -78,16 +95,6 @@ Note that the AppData folder is _hidden_ by default, so it might not be visible 
 3. Paste `%AppData%\Fatshark\Darktide` then press <kbd>Enter</kbd>
 
 Alternatively, you can open the Windows Run dialogue (shortcut: <kbd>Windows</kbd> + <kbd>R</kbd>), then paste: `%AppData%\Fatshark\Darktide`, and press <kbd>Enter</kbd>.
-
-----
-## Where can I find the game logs?
-Game logs (also called "console logs") are stored within the `console_logs` folder inside the Windows AppData folder: `%AppData%\Fatshark\Darktide\console_logs`. This folder may be in a different location for players such as those who own the Microsoft Store version of Darktide; see [above for help locating the AppData folder](#what-is-and-where-is-the-appdata-folder).
-
-Game logs are text files, so they can be uploaded, opened with Notepad, etc. 
-
-Note that a game log is generated every time the game is launched. 
-
-The log's name will begin with `console-yyyy-mm-dd-hh.mm.ss-xxxxxxxxxx.log`, where `yyyy-mm-dd-hh.mm.ss` is the timestamp of when the log was created, based on UTC, Coordinated Universal Time. `yyyy-mm-dd` is the date (year-month-day), and `hh.mm.ss` is the time, using a 24-hour clock (hours.minutes.seconds).
 
 ----
 ## Where are mod settings stored?
