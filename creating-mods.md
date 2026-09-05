@@ -77,7 +77,7 @@ DMF currently uses the `version` and `author` values in the Mod Options header a
 ### `localization` 
 + Type: _[object (object (string))]_
 
-This object contains the localizations for any fields. Each field in `localization` is the language id, and the associated value is an object containing the field names and what string replaces the default value. DMF merges these localizations based on field, regardless of content. However, `version` is typically not meant to be localized.
+This object contains the localizations for any fields. Each field in `localization` is the language id, and the associated value is an object containing the field names and what string replaces the default value. DMF merges these localizations based on field, regardless of content. Which fields are localized is left to the localizer's discretion; however, `version` is typically meant to be not localized.
 
 ## Useful resources
 
