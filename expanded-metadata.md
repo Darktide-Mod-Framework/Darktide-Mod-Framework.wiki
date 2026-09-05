@@ -58,7 +58,7 @@ A URL to the webpage where the mod's source code is hosted, if this is a differe
 ### `funding`
 + Type: _[object (string)]_
 
-Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to make it clearer for the third party tools.
+Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to label the URL clearly, so non-DMF tools won't need to implement complicated logic to determine which URL leads where. Such as if a mod manager has specific icons for Kofi and Patreon, it'll be easy to find the associated URL.
 
 ### `dependencies`
 + Type: _[object]_
