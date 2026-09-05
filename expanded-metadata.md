@@ -1,5 +1,5 @@
 # Expanded Metadata
-The `info.json` metadata object is an optional file that contains various details about the mod, intended to provide a standardized format for various tools to read. The main fields are used natively by DMF, but they are not required; these fields are described in the [Creating Mods page](https://dmf-docs.darkti.de/#/creating-mods#infojson-optional). This page details the expanded community convention for other fields which we've found useful.
+The `info.json` metadata object is an optional file that contains various details about the mod, intended to provide a standardized format for various tools to read. The main fields are fields which are used natively by DMF; see the [Creating Mods page](https://dmf-docs.darkti.de/#/creating-mods#infojson-optional). This page details the community convention for fields which can be used by non-DMF tools, such as mod managers, to present clearer information to users and/or implement additional functionality.
 
 ```json
 {
@@ -38,7 +38,7 @@ The `info.json` metadata object is an optional file that contains various detail
 ### `name`
 + Type: _[string]_
 
-English display name for the mod. This is technically independent from the `mod_name` in `mod_localization.lua` but it's recommended to copy those values over. The intent is to allow tools to access this information without having to read a lua file.
+English display name for the mod. This is technically independent from the `mod_name` in `mod_localization.lua`, but it's recommended to copy those values. The intent is to allow tools to access this information without having to read a lua file.
 
 ### `description`
 + Type: _[string]_
@@ -58,7 +58,7 @@ A URL to the webpage where the mod's source code is hosted, if this is a differe
 ### `funding`
 + Type: _[object (string)]_
 
-Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to make it clear for the third party tools.
+Each `field: value` pair contains strings for the donation medium name and URL to the donation medium. The idea behind having the field is to make it clearer for the third party tools.
 
 ### `dependencies`
 + Type: _[object]_
