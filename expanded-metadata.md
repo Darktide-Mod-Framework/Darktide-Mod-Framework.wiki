@@ -24,6 +24,7 @@ The `info.json` metadata object is an optional file that contains various detail
       "description": "描述"
     },
     "de": {
+      "author": "Autorenname",
       "name": "Mein Mod",
       "description": "Beschreibung"
     }
@@ -87,6 +88,4 @@ A list of mods which this mod will load before in the load order, if they are pr
 ### `localization`
 + Type: _[object (object (string))]_
 
-This object contains the localizations for the other fields here. Each field in `localization` is the language id, and the associated value is an object containing the field names and what string replaces the default value.
-
-Which fields are localized is left to the localizer's discretion. Typically, the `name` and `description` are the only fields localized.
+This is the same `localization` in the main fields' description. It's included here to demonstrate how to localize main fields and expanded fields.
