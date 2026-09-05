@@ -55,18 +55,29 @@ Package resources listed in the optional `packages` array are loaded when the mo
 
 ### `info.json` (optional)
 
-A mod can provide a loose metadata object in `info.json`, next to its `.mod` file. No metadata field is required, and tools other than DMF may define and consume additional fields.
+A mod can provide a loose metadata object in `info.json`, next to its `.mod` file. No metadata field is required, and tools other than DMF may define and consume additional fields. For posterity, the community convention for other fields is described in the [Expanded Metadata page](https://dmf-docs.darkti.de/#/expanded-metadata).
 
 ```json
 {
   "version": "1.0.0",
   "author": "Author Name",
+  "localization": {
+    "de": {
+      "author": "Autorenname"
+    }
+  }
 }
 ```
 
+### `version` and `author`
++ Type: _[string]_
+
 DMF currently uses the `version` and `author` values in the Mod Options header and startup log. In the Mod Options header, the displayed mod name and description still come from `mod_data`. See [Mod Metadata](https://dmf-docs.darkti.de/#/mod-data#metadata) for details.
 
-While these are the only fields currently used by DMF, other fields can be added for use of third party tools, such as mod managers. For posterity, the community convention for other fields is described in the [Expanded Metadata page](https://dmf-docs.darkti.de/#/expanded-metadata).
+### `localization` 
++ Type: _[object (object (string))]_
+
+This object contains the localizations for any fields. Each field in `localization` is the language id, and the associated value is an object containing the field names and what string replaces the default value. DMF merges these localizations based on field, regardless of content. However, `version` is typically not meant to be localized.
 
 ## Useful resources
 
