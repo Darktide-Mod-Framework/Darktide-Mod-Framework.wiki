@@ -161,15 +161,17 @@ First, make sure that your Vortex has the latest version of the [Darktide Vortex
 With that updated, there are options for the next step.
 
 ### Running the "Patch Mods" tool in Vortex
-The simplest solution is to use the built-in "Patch Mods" button in Vortex, instead of clicking the batch file through the file explorer. This button is represented by the Darktide logo, and it's near the top of the left-hand sidebar in Vortex.
+The simplest solution is to use the built-in Darktide Mod Patcher button in Vortex. Look for the Darktide logo at the bottom left corner, above the "Play Button".
 
-Click this button:
+Click the button labelled 4. This will toggle mods for Darktide (enabled/disabled).
 
-![Vortex with an arrow pointing to the toggle mods button in the sidebar](https://i.imgur.com/Q2jBxTs.png)
+<img width="959" height="514" alt="Vortex GUI with labelled steps for finding, pinning, then using the patch mods tool" src="https://github.com/user-attachments/assets/52b9d8ae-a560-46c4-849d-d5b3c8e834a4" />
 
-This will toggle mods for Darktide (enabled/disabled).
+If you do not see this button, you can find it by going into the Vortex tools section. See 1-3 in the image, with corresponding information below.
 
-Alternatively, scroll further down the _Dashboard_ page in Vortex. There will be a _Tools_ section, where you can click "Patch Mods" for the same effect.
+1. In the left-most side bar, click this to make sure that you are currently managing Darktide with Vortex.
+2. In the next side bar, click _Tools_ to show the available tools. This may also be found by scrolling down on the _Dashboard_.
+3. In the list of tools, check if the Darktide Mod Patcher tool is pinned by looking at the icon in this box. The icon shows what will happen if you click on it, so if the icon is a crossed out pin, that means the tool is already pinned and will appear at box 4 whenever managing Darktide.
 
 ### Using Hardlink Deployment
 If there are still issues, check whether the file type of `toggle_darktide_mods.bat` in the Game Folder is `Windows Batch File` or `.symlink`.
