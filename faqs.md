@@ -59,7 +59,7 @@ Xbox / Windows Store:
 %AppData%/Fatshark/MicrosoftStore/Darktide/console_logs/
 ```
 
-Steam (Proton):
+Steam (Linux/Proton):
 ```
 <SteamLibrary>/steamapps/compatdata/1361210/pfx/drive_c/users/steamuser/AppData/Roaming/Fatshark/Darktide/console_logs/
 ```
