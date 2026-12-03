@@ -97,7 +97,7 @@ Some notable modders have graciously uploaded the source code of their mods:
 - [Aussiemon's Darktide Mods](https://github.com/aussiemon/darktide-mods)
 - [raindish's Darktide Mods](https://github.com/danreeves/darktide-mods)
 - [Wobin's Darktide Mods](https://github.com/stars/Wobin/lists/darktide-mods)
-- [alxl's Darktide Mods](https://github.com/ItsAlxl/DarktideMods)
+- [alxl's Darktide Mods](https://codeberg.org/alxl/darktide-mods)
 - [deluxghost's Darktide Mods](https://github.com/deluxghost/darktide-mods)
 - [Zombine's Darktide Mods](https://github.com/zombine04/darktide-mods)
 - [Seventeen's Darktide Mods](https://github.com/ronvoluted/darktide-mods)
